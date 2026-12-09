@@ -1,6 +1,6 @@
 {
   "version": "3.1-hybrid-rain-muskingum-calibrated-sigma",
-  "trainedAt": "2026-12-09T21:45:41.598Z",
+  "trainedAt": "2026-12-09T21:59:29.977Z",
   "sourceDir": "Eventi Precedenti",
   "rainfallSource": "OpenData ARPAE-SIMC (B13011 15-min IDW)",
   "eventsFiles": [
@@ -21,9 +21,9 @@
     "directCalibratedNodes": 24,
     "headwatersRainCalibrated": 5,
     "hybridRainReaches": 5,
-    "avgR2": 0.9131,
-    "avgRmseMeters": 0.289,
-    "avgPeakMaeMeters": 0.22
+    "avgR2": 0.9142,
+    "avgRmseMeters": 0.281,
+    "avgPeakMaeMeters": 0.206
   },
   "topologicalOrder": [
     "3037",
@@ -348,27 +348,29 @@
     "3105": {
       "targetId": "3105",
       "targetName": "Castelbolognese",
-      "mode": "single_muskingum_power",
+      "mode": "compound_golena_muskingum",
       "parents": [
         {
           "id": "3057",
           "name": "Tebano",
-          "lagHours": 0.75,
-          "kHours": 1,
-          "gamma": 0.85,
+          "lagHours": 1.25,
+          "kHours": 0.5,
+          "gamma": 1,
           "hRef": 0.46,
-          "coef": 1.6867
+          "coef": 1.2859,
+          "knee": 3.982,
+          "bend": 0.2394
         }
       ],
       "lateralRain": null,
-      "intercept": -1.3531,
-      "tauEffectiveHours": 1.45,
-      "rmse": 0.223,
-      "loocvRmse": 0.264,
-      "r2": 0.9815,
-      "peakMae": 0.061,
+      "intercept": -0.9377,
+      "tauEffectiveHours": 1.6,
+      "rmse": 0.171,
+      "loocvRmse": 0.206,
+      "r2": 0.9889,
+      "peakMae": 0.073,
       "nEvents": 2,
-      "nPoints": 484,
+      "nPoints": 480,
       "hMinObs": -0.27,
       "hMaxObs": 5.53,
       "events": [
@@ -379,16 +381,16 @@
         {
           "event": "14 Marzo 2025/Senio_14_03_2025.xlsx",
           "obsPeak": 5.1,
-          "predPeak": 5.19,
-          "peakErr": 0.09,
-          "dtPeakPredH": 0.25
+          "predPeak": 5.22,
+          "peakErr": 0.12,
+          "dtPeakPredH": 0.5
         },
         {
           "event": "25 Dicembre 2025/Senio 25_12_25.xlsx",
           "obsPeak": 5.53,
           "predPeak": 5.56,
           "peakErr": 0.03,
-          "dtPeakPredH": -1.5
+          "dtPeakPredH": -1.25
         }
       ]
     },
@@ -521,7 +523,7 @@
     "3133": {
       "targetId": "3133",
       "targetName": "S. Agata",
-      "mode": "single_muskingum_power",
+      "mode": "compound_golena_muskingum",
       "parents": [
         {
           "id": "3140",
@@ -530,16 +532,18 @@
           "kHours": 2.5,
           "gamma": 1,
           "hRef": 3.5,
-          "coef": 1.1657
+          "coef": 1.1825,
+          "knee": 7.131,
+          "bend": 0.4227
         }
       ],
       "lateralRain": null,
-      "intercept": 4.2568,
+      "intercept": 4.2052,
       "tauEffectiveHours": 2,
-      "rmse": 0.29,
-      "loocvRmse": 0.363,
-      "r2": 0.9885,
-      "peakMae": 0.204,
+      "rmse": 0.278,
+      "loocvRmse": 0.35,
+      "r2": 0.9895,
+      "peakMae": 0.165,
       "nEvents": 4,
       "nPoints": 815,
       "hMinObs": 4.66,
@@ -554,29 +558,29 @@
         {
           "event": "12 novembre 2026/Santerno_06_12_2026.xlsx",
           "obsPeak": 11.98,
-          "predPeak": 12.09,
-          "peakErr": 0.11,
+          "predPeak": 12.15,
+          "peakErr": 0.17,
           "dtPeakPredH": 0.5
         },
         {
           "event": "14 Marzo 2025/Santerno_14_03_2025.xlsx",
           "obsPeak": 13.23,
-          "predPeak": 12.92,
-          "peakErr": -0.31,
+          "predPeak": 12.86,
+          "peakErr": -0.37,
           "dtPeakPredH": 0.75
         },
         {
           "event": "19 Settembre 2024/Santerno_19_09_2024.xlsx",
           "obsPeak": 13.51,
-          "predPeak": 13.84,
-          "peakErr": 0.33,
+          "predPeak": 13.47,
+          "peakErr": -0.04,
           "dtPeakPredH": 1.75
         },
         {
           "event": "25 Dicembre 2025/Santerno 25_12_25.xlsx",
           "obsPeak": 12.87,
-          "predPeak": 12.81,
-          "peakErr": -0.06,
+          "predPeak": 12.79,
+          "peakErr": -0.08,
           "dtPeakPredH": 1
         }
       ],
@@ -584,27 +588,29 @@
         {
           "targetId": "3133",
           "targetName": "S. Agata",
-          "mode": "single_muskingum_power",
+          "mode": "compound_golena_muskingum",
           "parents": [
             {
               "id": "3143",
               "name": "Imola",
-              "lagHours": 3.5,
-              "kHours": 2.5,
-              "gamma": 0.55,
+              "lagHours": 2.5,
+              "kHours": 3.5,
+              "gamma": 1,
               "hRef": 0.34,
-              "coef": 7.4904
+              "coef": 4.7195,
+              "knee": 1.853,
+              "bend": 4.2823
             }
           ],
           "lateralRain": null,
-          "intercept": 1.8867,
-          "tauEffectiveHours": 5.25,
-          "rmse": 0.419,
-          "loocvRmse": 0.477,
-          "r2": 0.9674,
-          "peakMae": 0.503,
+          "intercept": 4.2599,
+          "tauEffectiveHours": 4.95,
+          "rmse": 0.322,
+          "loocvRmse": 0.401,
+          "r2": 0.982,
+          "peakMae": 0.141,
           "nEvents": 3,
-          "nPoints": 649,
+          "nPoints": 661,
           "hMinObs": 4.66,
           "hMaxObs": 13.51,
           "events": [
@@ -616,23 +622,23 @@
             {
               "event": "14 Marzo 2025/Santerno_14_03_2025.xlsx",
               "obsPeak": 13.23,
-              "predPeak": 13.89,
-              "peakErr": 0.66,
-              "dtPeakPredH": -8.5
+              "predPeak": 13.19,
+              "peakErr": -0.04,
+              "dtPeakPredH": -9.25
             },
             {
               "event": "19 Settembre 2024/Santerno_19_09_2024.xlsx",
               "obsPeak": 13.51,
-              "predPeak": 13.91,
-              "peakErr": 0.4,
+              "predPeak": 13.17,
+              "peakErr": -0.34,
               "dtPeakPredH": -1
             },
             {
               "event": "25 Dicembre 2025/Santerno 25_12_25.xlsx",
               "obsPeak": 12.87,
-              "predPeak": 12.43,
-              "peakErr": -0.44,
-              "dtPeakPredH": 1.75
+              "predPeak": 12.91,
+              "peakErr": 0.04,
+              "dtPeakPredH": 0.75
             }
           ]
         }
@@ -704,27 +710,29 @@
         {
           "targetId": "3134",
           "targetName": "S. Bernardino",
-          "mode": "single_muskingum_power",
+          "mode": "compound_golena_muskingum",
           "parents": [
             {
               "id": "3140",
               "name": "Mordano",
-              "lagHours": 2.75,
-              "kHours": 2.5,
-              "gamma": 0.65,
+              "lagHours": 2,
+              "kHours": 3.5,
+              "gamma": 1,
               "hRef": 3.5,
-              "coef": 2.6264
+              "coef": 1.3808,
+              "knee": 4.615,
+              "bend": 0.5741
             }
           ],
           "lateralRain": null,
-          "intercept": 2.6163,
-          "tauEffectiveHours": 4.5,
-          "rmse": 0.35,
-          "loocvRmse": 0.406,
-          "r2": 0.9826,
-          "peakMae": 0.199,
+          "intercept": 3.6403,
+          "tauEffectiveHours": 4.45,
+          "rmse": 0.29,
+          "loocvRmse": 0.332,
+          "r2": 0.9884,
+          "peakMae": 0.139,
           "nEvents": 4,
-          "nPoints": 775,
+          "nPoints": 787,
           "hMinObs": 3.41,
           "hMaxObs": 12.6,
           "events": [
@@ -737,30 +745,30 @@
             {
               "event": "12 novembre 2026/Santerno_06_12_2026.xlsx",
               "obsPeak": 11.43,
-              "predPeak": 11.68,
-              "peakErr": 0.25,
-              "dtPeakPredH": 0
+              "predPeak": 11.41,
+              "peakErr": -0.02,
+              "dtPeakPredH": 0.5
             },
             {
               "event": "14 Marzo 2025/Santerno_14_03_2025.xlsx",
               "obsPeak": 12.43,
-              "predPeak": 12.29,
-              "peakErr": -0.14,
-              "dtPeakPredH": 2.75
+              "predPeak": 12.25,
+              "peakErr": -0.18,
+              "dtPeakPredH": 2.25
             },
             {
               "event": "19 Settembre 2024/Santerno_19_09_2024.xlsx",
               "obsPeak": 12.6,
-              "predPeak": 12.95,
-              "peakErr": 0.35,
-              "dtPeakPredH": 2.25
+              "predPeak": 12.82,
+              "peakErr": 0.22,
+              "dtPeakPredH": 2.5
             },
             {
               "event": "25 Dicembre 2025/Santerno 25_12_25.xlsx",
               "obsPeak": 12.27,
-              "predPeak": 12.21,
-              "peakErr": -0.06,
-              "dtPeakPredH": 2.25
+              "predPeak": 12.13,
+              "peakErr": -0.14,
+              "dtPeakPredH": 2
             }
           ]
         }
@@ -872,25 +880,27 @@
     "3136": {
       "targetId": "3136",
       "targetName": "Fusignano",
-      "mode": "single_muskingum_power",
+      "mode": "compound_golena_muskingum",
       "parents": [
         {
           "id": "3135",
           "name": "Cotignola",
           "lagHours": 2,
           "kHours": 1.5,
-          "gamma": 0.95,
+          "gamma": 1,
           "hRef": 8.03,
-          "coef": 1.2193
+          "coef": 1.1227,
+          "knee": 6.655,
+          "bend": 0.5251
         }
       ],
       "lateralRain": null,
-      "intercept": 3.9059,
+      "intercept": 3.936,
       "tauEffectiveHours": 3.05,
-      "rmse": 0.318,
-      "loocvRmse": 0.526,
-      "r2": 0.9808,
-      "peakMae": 0.407,
+      "rmse": 0.291,
+      "loocvRmse": 0.496,
+      "r2": 0.984,
+      "peakMae": 0.264,
       "nEvents": 2,
       "nPoints": 474,
       "hMinObs": 4.23,
@@ -903,15 +913,15 @@
         {
           "event": "14 Marzo 2025/Senio_14_03_2025.xlsx",
           "obsPeak": 12.07,
-          "predPeak": 11.6,
-          "peakErr": -0.47,
+          "predPeak": 11.58,
+          "peakErr": -0.49,
           "dtPeakPredH": 1.25
         },
         {
           "event": "25 Dicembre 2025/Senio 25_12_25.xlsx",
           "obsPeak": 12.12,
-          "predPeak": 12.46,
-          "peakErr": 0.34,
+          "predPeak": 12.08,
+          "peakErr": -0.04,
           "dtPeakPredH": 1.25
         }
       ]
@@ -966,27 +976,29 @@
     "3140": {
       "targetId": "3140",
       "targetName": "Mordano",
-      "mode": "single_muskingum_power",
+      "mode": "compound_golena_muskingum",
       "parents": [
         {
           "id": "3143",
           "name": "Imola",
-          "lagHours": 1.25,
-          "kHours": 2.5,
-          "gamma": 0.55,
+          "lagHours": 2,
+          "kHours": 1.5,
+          "gamma": 1,
           "hRef": 0.34,
-          "coef": 6.5586
+          "coef": 3.9119,
+          "knee": 1.853,
+          "bend": 3.348
         }
       ],
       "lateralRain": null,
-      "intercept": 1.309,
-      "tauEffectiveHours": 3,
-      "rmse": 0.467,
-      "loocvRmse": 0.631,
-      "r2": 0.9475,
-      "peakMae": 0.424,
+      "intercept": 3.712,
+      "tauEffectiveHours": 3.05,
+      "rmse": 0.408,
+      "loocvRmse": 0.575,
+      "r2": 0.9576,
+      "peakMae": 0.264,
       "nEvents": 3,
-      "nPoints": 676,
+      "nPoints": 667,
       "hMinObs": 3.55,
       "hMaxObs": 11.89,
       "events": [
@@ -998,23 +1010,23 @@
         {
           "event": "14 Marzo 2025/Santerno_14_03_2025.xlsx",
           "obsPeak": 11.04,
-          "predPeak": 11.82,
-          "peakErr": 0.78,
-          "dtPeakPredH": -9.5
+          "predPeak": 11.29,
+          "peakErr": 0.25,
+          "dtPeakPredH": -8.75
         },
         {
           "event": "19 Settembre 2024/Santerno_19_09_2024.xlsx",
           "obsPeak": 11.89,
-          "predPeak": 11.84,
-          "peakErr": -0.05,
-          "dtPeakPredH": -1
+          "predPeak": 11.35,
+          "peakErr": -0.54,
+          "dtPeakPredH": -0.5
         },
         {
           "event": "25 Dicembre 2025/Santerno 25_12_25.xlsx",
           "obsPeak": 10.98,
-          "predPeak": 10.54,
-          "peakErr": -0.44,
-          "dtPeakPredH": 1
+          "predPeak": 10.98,
+          "peakErr": 0,
+          "dtPeakPredH": 0.75
         }
       ]
     },
@@ -1520,32 +1532,27 @@
         {
           "targetId": "3189",
           "targetName": "Faenza",
-          "mode": "hybrid_muskingum_rain",
+          "mode": "compound_golena_muskingum",
           "parents": [
             {
               "id": "3217",
               "name": "Strada Casale",
               "lagHours": 4,
-              "kHours": 0,
-              "gamma": 0.65,
+              "kHours": 0.5,
+              "gamma": 1,
               "hRef": 0.15,
-              "coef": 3.2802
+              "coef": 3.5911,
+              "knee": 1.452,
+              "bend": 2.6049
             }
           ],
-          "lateralRain": {
-            "rainKey": "Lamone",
-            "s50": 25,
-            "tSoilH": 48,
-            "tauHours": 3,
-            "tResH": 3,
-            "coef": 2.0549
-          },
-          "intercept": -1.1194,
-          "tauEffectiveHours": 4,
-          "rmse": 0.591,
-          "loocvRmse": 1,
-          "r2": 0.8856,
-          "peakMae": 0.596,
+          "lateralRain": null,
+          "intercept": -0.1603,
+          "tauEffectiveHours": 4.35,
+          "rmse": 1.08,
+          "loocvRmse": 1.307,
+          "r2": 0.618,
+          "peakMae": 1.013,
           "nEvents": 3,
           "nPoints": 643,
           "hMinObs": 0.09,
@@ -1559,23 +1566,23 @@
             {
               "event": "14 Marzo 2025/Lamone_14_03_2025.xlsx",
               "obsPeak": 6.14,
-              "predPeak": 6.71,
-              "peakErr": 0.57,
+              "predPeak": 6.08,
+              "peakErr": -0.06,
               "dtPeakPredH": -2.75
             },
             {
               "event": "19 Settembre 2024/Lamone_19_09_2024.xlsx",
               "obsPeak": 7.84,
-              "predPeak": 8.39,
-              "peakErr": 0.55,
-              "dtPeakPredH": -2.75
+              "predPeak": 5.5,
+              "peakErr": -2.34,
+              "dtPeakPredH": -2.5
             },
             {
               "event": "25 Dicembre 2025/Lamone 25_12_25.xlsx",
               "obsPeak": 5.18,
-              "predPeak": 4.51,
-              "peakErr": -0.67,
-              "dtPeakPredH": 0.25
+              "predPeak": 4.54,
+              "peakErr": -0.64,
+              "dtPeakPredH": 1.25
             }
           ]
         }
@@ -1584,27 +1591,29 @@
     "3194": {
       "targetId": "3194",
       "targetName": "Mezzano",
-      "mode": "single_muskingum_power",
+      "mode": "compound_golena_muskingum",
       "parents": [
         {
           "id": "3200",
           "name": "Pieve Cesato",
-          "lagHours": 2.75,
+          "lagHours": 2.5,
           "kHours": 2.5,
-          "gamma": 0.85,
+          "gamma": 1,
           "hRef": 0.82,
-          "coef": 1.4079
+          "coef": 1.0813,
+          "knee": 5.889,
+          "bend": 0.3864
         }
       ],
       "lateralRain": null,
-      "intercept": 0.2772,
-      "tauEffectiveHours": 4.5,
-      "rmse": 0.247,
-      "loocvRmse": 0.392,
-      "r2": 0.9875,
-      "peakMae": 0.107,
+      "intercept": 0.4584,
+      "tauEffectiveHours": 4.25,
+      "rmse": 0.187,
+      "loocvRmse": 0.321,
+      "r2": 0.9929,
+      "peakMae": 0.084,
       "nEvents": 2,
-      "nPoints": 368,
+      "nPoints": 370,
       "hMinObs": 0.67,
       "hMaxObs": 8.62,
       "events": [
@@ -1615,16 +1624,16 @@
         {
           "event": "14 Marzo 2025/Lamone_14_03_2025.xlsx",
           "obsPeak": 8.62,
-          "predPeak": 8.81,
-          "peakErr": 0.19,
+          "predPeak": 8.57,
+          "peakErr": -0.05,
           "dtPeakPredH": 3.25
         },
         {
           "event": "25 Dicembre 2025/Lamone 25_12_25.xlsx",
           "obsPeak": 8.09,
-          "predPeak": 8.12,
-          "peakErr": 0.03,
-          "dtPeakPredH": 1.25
+          "predPeak": 7.97,
+          "peakErr": -0.12,
+          "dtPeakPredH": 1
         }
       ],
       "note": "Calibrato su eventi ad argini integri (esclusa rotta Traversara 19/09/2024)"
@@ -2082,7 +2091,7 @@
       "tauEffectiveHours": 1.7,
       "rmse": 0.45,
       "loocvRmse": null,
-      "r2": 0.9875,
+      "r2": 0.9929,
       "peakMae": null,
       "nEvents": 2,
       "nPoints": 0,
@@ -2220,8 +2229,8 @@
       ],
       "flood": [
         0.06,
-        0.07,
-        0.2,
+        0.09,
+        0.19,
         0.34,
         0.46,
         0.81,
@@ -2286,7 +2295,7 @@
       ]
     },
     "3133": {
-      "calm": 0.07,
+      "calm": 0.08,
       "leads": [
         0.5,
         1,
@@ -2300,12 +2309,12 @@
         14
       ],
       "flood": [
-        0.07,
+        0.08,
         0.09,
-        0.23,
-        0.38,
-        0.53,
-        0.87,
+        0.21,
+        0.36,
+        0.51,
+        0.85,
         1.15,
         1.15,
         1.15,
@@ -2313,7 +2322,7 @@
       ]
     },
     "3134": {
-      "calm": 0.07,
+      "calm": 0.08,
       "leads": [
         0.5,
         1,
@@ -2327,14 +2336,14 @@
         14
       ],
       "flood": [
-        0.07,
-        0.07,
+        0.08,
+        0.08,
         0.11,
         0.19,
-        0.28,
-        0.48,
-        0.73,
-        1.04,
+        0.27,
+        0.46,
+        0.72,
+        1.02,
         1.15,
         1.15
       ]
@@ -2358,7 +2367,7 @@
         0.08,
         0.17,
         0.27,
-        0.35,
+        0.34,
         0.45,
         0.6,
         0.89,
@@ -2382,14 +2391,14 @@
       ],
       "flood": [
         0.05,
-        0.11,
+        0.1,
         0.19,
         0.26,
-        0.35,
-        0.54,
+        0.34,
+        0.53,
         0.71,
-        0.81,
-        0.96,
+        0.83,
+        0.98,
         1.15
       ]
     },
@@ -2416,12 +2425,12 @@
         0.48,
         0.65,
         0.8,
-        0.86,
-        0.92
+        0.88,
+        0.95
       ]
     },
     "3140": {
-      "calm": 0.06,
+      "calm": 0.07,
       "leads": [
         0.5,
         1,
@@ -2437,10 +2446,10 @@
       "flood": [
         0.12,
         0.23,
-        0.42,
+        0.41,
         0.59,
-        0.77,
-        1.15,
+        0.76,
+        1.11,
         1.15,
         1.15,
         1.15,
@@ -2570,15 +2579,15 @@
         14
       ],
       "flood": [
-        0.07,
+        0.08,
         0.13,
-        0.16,
-        0.26,
-        0.31,
-        0.39,
-        0.55,
-        0.75,
-        0.96,
+        0.15,
+        0.24,
+        0.29,
+        0.36,
+        0.54,
+        0.74,
+        0.95,
         1.15
       ]
     },
@@ -2872,9 +2881,9 @@
         0.11,
         0.19,
         0.27,
-        0.45,
+        0.46,
         0.74,
-        1.13,
+        1.14,
         1.15,
         1.15
       ]

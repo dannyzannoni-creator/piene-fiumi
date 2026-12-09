@@ -3887,7 +3887,9 @@
                     const srcIdx = Math.max(0, i - lagTicks);
                     const uVal = uSm[srcIdx];
                     const eff = Math.max(0, uVal - p.hRef);
-                    out[i] += p.coef * (gamma === 1.0 ? eff : Math.pow(eff, gamma));
+                    let contrib = p.coef * (gamma === 1.0 ? eff : Math.pow(eff, gamma));
+                    if (p.knee > 0 && p.bend > 0 && eff > p.knee) contrib -= p.bend * (eff - p.knee);
+                    out[i] += contrib;
                 }
             }
 
@@ -4028,7 +4030,9 @@
                             for (let k = 0; k <= IDRO_PAST_STEPS; k++) {
                                 const uVal = uSm[Math.max(0, k - lagTicks)];
                                 const eff = Math.max(0, uVal - p.hRef);
-                                arr[k] += p.coef * (gamma === 1.0 ? eff : Math.pow(eff, gamma));
+                                let contrib = p.coef * (gamma === 1.0 ? eff : Math.pow(eff, gamma));
+                                if (p.knee > 0 && p.bend > 0 && eff > p.knee) contrib -= p.bend * (eff - p.knee);
+                                arr[k] += contrib;
                             }
                         });
                         if (node.lateralRain) {
@@ -4366,16 +4370,18 @@
                                 ? (0.006 * soilRunoffMult * extraRainPrev * Math.min(1, dtH / 3.0) * Math.exp(-Math.max(0, dtH - 4.0) / 8.0))
                                 : 0;
 
-                            // Assimilazione AR(1) a deriva zero a secco + riconciliazione morbida pendenza locale (0..2.5h)
-                            // In regime di piena (onda in atto o risalita significativa), il residuo istantaneo decade
-                            // esponenzialmente su tauEff così non si somma artificialmente al colmo calibrato di valle!
+                            // Assimilazione AR(1) asimmetrica:
+                            // - Se residualNow > 0 in piena (onda in anticipo), decade su tauEff per non sovrastimare il colmo.
+                            // - Se residualNow < 0 (stazione più bassa della curva media), resta ancorato (decay max 20%)
+                            //   per evitare di generare una falsa risalita di piena quando il fiume è in realtà più basso!
                             const floodActivity = Math.max(
                                 Math.abs(rawDelta),
                                 Math.max(0, (st.dhNow || 0) - 0.35) * 0.8,
                                 Math.abs(st.rate1h || 0) * 1.5
                             );
-                            const waveWeight = Math.max(0, Math.min(0.92, (floodActivity - 0.15) / 1.1));
-                            const assimOffset = residualNow * (1 - waveWeight * (1 - Math.exp(-dtH / Math.max(1.5, tauEff))));
+                            const baseWeight = Math.max(0, Math.min(0.92, (floodActivity - 0.15) / 1.1));
+                            const effWeight = residualNow >= 0 ? baseWeight : Math.min(0.20, baseWeight * 0.25);
+                            const assimOffset = residualNow * (1 - effWeight * (1 - Math.exp(-dtH / Math.max(1.5, tauEff))));
                             const slopeCorr = (Math.abs(st.rate1h) >= 0.02 || Math.abs(rawDelta) >= 0.05)
                                 ? (0.28 * slopeDiff * dtH * Math.exp(-dtH / 1.1))
                                 : 0;

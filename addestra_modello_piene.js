@@ -619,13 +619,114 @@ function fitSingleInputNode(targetId, targetName, parentId, parentName, eventsDa
     let lateralRain = null;
     let finalIntercept = best.intercept;
     let finalCoef = best.coef;
+    let finalKnee = 0;
+    let finalBend = 0;
     let finalRmse = best.rmse;
     let finalR2 = best.r2;
     let finalLoocv = baseLoocv;
     let finalRMaps = null;
+    let finalSmPairs = smPairs;
+    let finalLagTicks = best.lagTicks;
+    let finalKHours = best.kHours;
+    let finalGamma = best.gamma;
+
+    // Prova curva di sezione composta (alveo inciso + golena arginata):
+    // h = intercept + coef * eff - bend * max(0, eff - knee), strettamente monotona (coef - bend >= 0.08 * coef).
+    // Accettata SOLO se migliora LOOCV e RMSE/picco rispetto alla singola legge di potenza!
+    let uMax = -Infinity;
+    for (const p of evPairs) for (const v of p.du.values()) if (v > uMax) uMax = v;
+    const uSpan = uMax - hRef;
+    if (uSpan > 0.8 && evPairs.length >= 2) {
+        let bestGolena = null;
+        for (const kH of [0.5, 1.5, 2.5, 3.5]) {
+            const gPairs = evPairs.map(p => ({ ...p, du: smoothSeriesMuskingum(p.du, kH) }));
+            for (let lag = lagMin; lag <= lagMax; lag++) {
+                const rawX = [], ys = [];
+                for (const p of gPairs) {
+                    for (const [tk, vy] of p.dv.entries()) {
+                        const ux = p.du.get(tk - lag);
+                        if (ux !== undefined) { rawX.push(ux); ys.push(vy); }
+                    }
+                }
+                if (ys.length < 30) continue;
+                for (const kFrac of [0.45, 0.55, 0.65, 0.75, 0.85]) {
+                    const knee = Number((uSpan * kFrac).toFixed(3));
+                    const X = rawX.map(ux => {
+                        const e = Math.max(0, ux - hRef);
+                        return [1.0, e, -Math.max(0, e - knee)];
+                    });
+                    const fit = fitLinearMulti(X, ys, 1e-3);
+                    if (!fit || fit.beta[1] <= 0.10 || fit.beta[2] <= 0.05 || (fit.beta[1] - fit.beta[2]) < 0.08 * fit.beta[1]) continue;
+                    let pkSum = 0, pkCnt = 0;
+                    for (const p of gPairs) {
+                        let om = -Infinity, pm = -Infinity;
+                        for (const [tk, vy] of p.dv.entries()) {
+                            const ux = p.du.get(tk - lag);
+                            if (ux === undefined) continue;
+                            const e = Math.max(0, ux - hRef);
+                            const pr = fit.beta[0] + fit.beta[1] * e - fit.beta[2] * Math.max(0, e - knee);
+                            if (vy > om) om = vy;
+                            if (pr > pm) pm = pr;
+                        }
+                        if (om > -Infinity && pm > -Infinity) { pkSum += Math.abs(pm - om); pkCnt++; }
+                    }
+                    const pkMae = pkCnt > 0 ? pkSum / pkCnt : 0;
+                    const score = 0.65 * fit.rmse + 0.35 * pkMae;
+                    if (!bestGolena || score < bestGolena.score) {
+                        bestGolena = { score, kH, lag, knee, rmse: fit.rmse, r2: fit.r2, pkMae, beta: fit.beta, gPairs, nPoints: ys.length };
+                    }
+                }
+            }
+        }
+        if (bestGolena && bestGolena.rmse < best.rmse * 0.985 && bestGolena.pkMae <= best.pkMae * 0.95 + 0.02) {
+            let sq = 0, n = 0;
+            for (let hold = 0; hold < bestGolena.gPairs.length; hold++) {
+                const tx = [], ty = [];
+                for (let j = 0; j < bestGolena.gPairs.length; j++) {
+                    if (j === hold) continue;
+                    for (const [tk, vy] of bestGolena.gPairs[j].dv.entries()) {
+                        const ux = bestGolena.gPairs[j].du.get(tk - bestGolena.lag);
+                        if (ux !== undefined) {
+                            const e = Math.max(0, ux - hRef);
+                            tx.push([1.0, e, -Math.max(0, e - bestGolena.knee)]);
+                            ty.push(vy);
+                        }
+                    }
+                }
+                const lf = fitLinearMulti(tx, ty, 1e-3);
+                if (!lf || lf.beta[1] <= 0 || (lf.beta[1] - Math.max(0, lf.beta[2])) <= 0) continue;
+                for (const [tk, vy] of bestGolena.gPairs[hold].dv.entries()) {
+                    const ux = bestGolena.gPairs[hold].du.get(tk - bestGolena.lag);
+                    if (ux !== undefined) {
+                        const e = Math.max(0, ux - hRef);
+                        const pr = lf.beta[0] + lf.beta[1] * e - Math.max(0, lf.beta[2]) * Math.max(0, e - bestGolena.knee);
+                        sq += (vy - pr) ** 2; n++;
+                    }
+                }
+            }
+            const gLoocv = n > 0 ? Number(Math.sqrt(sq / n).toFixed(3)) : null;
+            if (gLoocv !== null && baseLoocv !== null && gLoocv < baseLoocv * 0.99) {
+                finalIntercept = bestGolena.beta[0];
+                finalCoef = bestGolena.beta[1];
+                finalKnee = bestGolena.knee;
+                finalBend = bestGolena.beta[2];
+                finalRmse = bestGolena.rmse;
+                finalR2 = bestGolena.r2;
+                finalLoocv = gLoocv;
+                finalSmPairs = bestGolena.gPairs;
+                finalLagTicks = bestGolena.lag;
+                finalKHours = bestGolena.kH;
+                finalGamma = 1.0;
+                baseLoocv = gLoocv;
+                best.pkMae = bestGolena.pkMae;
+                best.rmse = bestGolena.rmse;
+                best.nPoints = bestGolena.nPoints;
+            }
+        }
+    }
 
     // Prova ad aggiungere apporto laterale da pioggia interbacino (accettato SOLO se migliora davvero RMSE e LOOCV!)
-    const canTestRain = basinName && rainData && smPairs.every(p => rainData.events?.[p.evKey]?.basinAreal15m?.[basinName]);
+    const canTestRain = finalKnee === 0 && basinName && rainData && finalSmPairs.every(p => rainData.events?.[p.evKey]?.basinAreal15m?.[basinName]);
     if (canTestRain && best.r2 < 0.985) {
         let bestHybrid = null;
         for (const s50 of [25, 60, 100]) {
@@ -732,12 +833,16 @@ function fitSingleInputNode(targetId, targetName, parentId, parentName, eventsDa
     // Calcola diagnostiche colmo
     const peakErrs = [];
     const eventDiagnostics = [];
-    smPairs.forEach((p, idx) => {
+    finalSmPairs.forEach((p, idx) => {
         let obsMaxV = -Infinity, obsMaxTk = 0, predMaxV = -Infinity, predMaxTk = 0;
         for (const [tk, vy] of p.dv.entries()) {
-            const ux = p.du.get(tk - best.lagTicks);
+            const ux = p.du.get(tk - finalLagTicks);
             if (ux === undefined) continue;
-            let pred = finalIntercept + finalCoef * Math.pow(Math.max(0, ux - hRef), best.gamma);
+            const eff = Math.max(0, ux - hRef);
+            let pred = finalIntercept + finalCoef * (finalGamma === 1.0 ? eff : Math.pow(eff, finalGamma));
+            if (finalKnee > 0 && finalBend > 0 && eff > finalKnee) {
+                pred -= finalBend * (eff - finalKnee);
+            }
             if (lateralRain && finalRMaps) {
                 const rv = finalRMaps[idx].get(tk);
                 if (rv === undefined) continue;
@@ -758,24 +863,27 @@ function fitSingleInputNode(targetId, targetName, parentId, parentName, eventsDa
         }
     });
 
-    const lagHours = best.lagTicks * 0.25;
-    const tauEffectiveHours = Number((lagHours + 0.7 * best.kHours).toFixed(2));
+    const lagHours = finalLagTicks * 0.25;
+    const tauEffectiveHours = Number((lagHours + 0.7 * finalKHours).toFixed(2));
+    const parentSpec = {
+        id: parentId,
+        name: parentName,
+        lagHours: Number(lagHours.toFixed(2)),
+        kHours: Number(finalKHours.toFixed(2)),
+        gamma: Number(finalGamma.toFixed(2)),
+        hRef,
+        coef: Number(finalCoef.toFixed(4))
+    };
+    if (finalKnee > 0 && finalBend > 0) {
+        parentSpec.knee = Number(finalKnee.toFixed(3));
+        parentSpec.bend = Number(finalBend.toFixed(4));
+    }
 
     return {
         targetId,
         targetName,
-        mode: lateralRain ? "hybrid_muskingum_rain" : "single_muskingum_power",
-        parents: [
-            {
-                id: parentId,
-                name: parentName,
-                lagHours: Number(lagHours.toFixed(2)),
-                kHours: Number(best.kHours.toFixed(2)),
-                gamma: Number(best.gamma.toFixed(2)),
-                hRef,
-                coef: Number(finalCoef.toFixed(4))
-            }
-        ],
+        mode: lateralRain ? "hybrid_muskingum_rain" : (finalKnee > 0 ? "compound_golena_muskingum" : "single_muskingum_power"),
+        parents: [parentSpec],
         lateralRain,
         intercept: Number(finalIntercept.toFixed(4)),
         tauEffectiveHours,
@@ -1310,7 +1418,9 @@ function calibrateEmpiricalSigmaProfiles(topologicalOrder, headwaters, nodes, ev
                         const gamma = p.gamma || 1.0;
                         for (let i = 0; i < TOTAL_LEN; i++) {
                             const eff = Math.max(0, uSm[Math.max(0, i - lagTicks)] - p.hRef);
-                            rawRouted[i] += p.coef * (gamma === 1.0 ? eff : Math.pow(eff, gamma));
+                            let contrib = p.coef * (gamma === 1.0 ? eff : Math.pow(eff, gamma));
+                            if (p.knee > 0 && p.bend > 0 && eff > p.knee) contrib -= p.bend * (eff - p.knee);
+                            rawRouted[i] += contrib;
                         }
                     }
                     if (activeSpec.lateralRain && rd.basinAreal15m[activeSpec.lateralRain.rainKey]) {
