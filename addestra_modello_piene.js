@@ -209,7 +209,33 @@ function parseArpaeXlsx(filePath) {
                 }
             }
         }
-        series[stName] = resampled;
+        // Rimozione spike isolati da disturbo sensore (es. Imola -2.38m tra 2.17m e 2.04m, Sarna/Tebano)
+        const allTicks = [...resampled.keys()].sort((x, y) => x - y);
+        if (allTicks.length >= 5) {
+            const cleaned = new Map(resampled);
+            for (let i = 0; i < allTicks.length; i++) {
+                const tk = allTicks[i];
+                const v = resampled.get(tk);
+                const nbrs = [];
+                for (let d = -2; d <= 2; d++) {
+                    if (d === 0) continue;
+                    const j = i + d;
+                    if (j >= 0 && j < allTicks.length && Math.abs(allTicks[j] - tk) <= 4) {
+                        nbrs.push(resampled.get(allTicks[j]));
+                    }
+                }
+                if (nbrs.length >= 2) {
+                    nbrs.sort((x, y) => x - y);
+                    const med = nbrs[Math.floor(nbrs.length / 2)];
+                    if (Math.abs(v - med) > 1.1) {
+                        cleaned.set(tk, med);
+                    }
+                }
+            }
+            series[stName] = cleaned;
+        } else {
+            series[stName] = resampled;
+        }
     }
     return series;
 }
@@ -515,8 +541,24 @@ function fitSingleInputNode(targetId, targetName, parentId, parentName, eventsDa
     const hRef = Number((uMin - 0.05).toFixed(3));
 
     const kCandidates = [0.0, 0.5, 1.0, 1.5, 2.5];
-    const gammaCandidates = [0.65, 0.80, 0.90, 1.00, 1.15];
+    const gammaCandidates = [0.55, 0.65, 0.75, 0.85, 0.95, 1.00, 1.10];
     const [lagMin, lagMax] = lagRangeTicks;
+
+    const evalPeakMae1D = (pairs, lagTicks, gamma, intercept, coef) => {
+        let sumE = 0, cntE = 0;
+        for (const p of pairs) {
+            let obsM = -Infinity, predM = -Infinity;
+            for (const [tk, vy] of p.dv.entries()) {
+                const ux = p.du.get(tk - lagTicks);
+                if (ux === undefined) continue;
+                const pr = intercept + coef * Math.pow(Math.max(0, ux - hRef), gamma);
+                if (vy > obsM) obsM = vy;
+                if (pr > predM) predM = pr;
+            }
+            if (obsM > -Infinity && predM > -Infinity) { sumE += Math.abs(predM - obsM); cntE++; }
+        }
+        return cntE > 0 ? sumE / cntE : 0;
+    };
 
     let best = null;
     for (const kH of kCandidates) {
@@ -535,9 +577,10 @@ function fitSingleInputNode(targetId, targetName, parentId, parentName, eventsDa
                 const X = rawX.map(ux => [1.0, Math.pow(Math.max(0, ux - hRef), gamma)]);
                 const fit = fitLinearMulti(X, ys, 1e-4);
                 if (!fit || fit.beta[1] <= 0.05) continue;
-                const score = fit.rmse * (1 + 0.03 * Math.abs(gamma - 1.0));
+                const pkMae = evalPeakMae1D(smPairs, lag, gamma, fit.beta[0], fit.beta[1]);
+                const score = (0.72 * fit.rmse + 0.28 * pkMae) * (1 + 0.02 * Math.abs(gamma - 1.0));
                 if (!best || score < best.score) {
-                    best = { score, rmse: fit.rmse, r2: fit.r2, intercept: fit.beta[0], coef: fit.beta[1], lagTicks: lag, kHours: kH, gamma, nPoints: ys.length };
+                    best = { score, rmse: fit.rmse, pkMae, r2: fit.r2, intercept: fit.beta[0], coef: fit.beta[1], lagTicks: lag, kHours: kH, gamma, nPoints: ys.length };
                 }
             }
         }
@@ -645,12 +688,29 @@ function fitSingleInputNode(targetId, targetName, parentId, parentName, eventsDa
                 if (n > 0) hybLoocv = Number(Math.sqrt(sq / n).toFixed(3));
             }
 
-            // Criterio rigoroso anti-overfitting: accetta solo se LOOCV migliora (o per singolo evento se RMSE migliora > 8%)
+            // Calcola errore colmo della versione ibrida per evitare che lateralRain peggiori i picchi!
+            let hybPkSum = 0, hybPkCnt = 0;
+            smPairs.forEach((p, idx) => {
+                let obsM = -Infinity, predM = -Infinity;
+                for (const [tk, vy] of p.dv.entries()) {
+                    const ux = p.du.get(tk - best.lagTicks);
+                    if (ux === undefined) continue;
+                    const rv = bestHybrid.rMaps[idx].get(tk) || 0;
+                    const pr = bestHybrid.beta[0] + bestHybrid.beta[1] * Math.pow(Math.max(0, ux - hRef), best.gamma) + bestHybrid.beta[2] * rv;
+                    if (vy > obsM) obsM = vy;
+                    if (pr > predM) predM = pr;
+                }
+                if (obsM > -Infinity && predM > -Infinity) { hybPkSum += Math.abs(predM - obsM); hybPkCnt++; }
+            });
+            const hybPeakMae = hybPkCnt > 0 ? hybPkSum / hybPkCnt : Infinity;
+
+            // Criterio rigoroso anti-overfitting: accetta solo se migliora LOOCV E non peggiora l'errore al colmo
             const loocvOk = (baseLoocv !== null && hybLoocv !== null)
                 ? (hybLoocv < baseLoocv * 0.98)
                 : (bestHybrid.rmse < best.rmse * 0.92);
+            const peakOk = hybPeakMae <= best.pkMae + 0.08;
 
-            if (loocvOk) {
+            if (loocvOk && peakOk) {
                 finalIntercept = bestHybrid.beta[0];
                 finalCoef = bestHybrid.beta[1];
                 finalRmse = bestHybrid.rmse;

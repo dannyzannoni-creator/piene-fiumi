@@ -4367,10 +4367,17 @@
                                 : 0;
 
                             // Assimilazione AR(1) a deriva zero a secco + riconciliazione morbida pendenza locale (0..2.5h)
-                            const waveWeight = Math.max(0, Math.min(0.65, (Math.abs(rawDelta) - 0.15) / 1.8));
-                            const assimOffset = residualNow * (1 - waveWeight * (1 - Math.exp(-dtH / Math.max(2.0, tauEff))));
+                            // In regime di piena (onda in atto o risalita significativa), il residuo istantaneo decade
+                            // esponenzialmente su tauEff così non si somma artificialmente al colmo calibrato di valle!
+                            const floodActivity = Math.max(
+                                Math.abs(rawDelta),
+                                Math.max(0, (st.dhNow || 0) - 0.35) * 0.8,
+                                Math.abs(st.rate1h || 0) * 1.5
+                            );
+                            const waveWeight = Math.max(0, Math.min(0.92, (floodActivity - 0.15) / 1.1));
+                            const assimOffset = residualNow * (1 - waveWeight * (1 - Math.exp(-dtH / Math.max(1.5, tauEff))));
                             const slopeCorr = (Math.abs(st.rate1h) >= 0.02 || Math.abs(rawDelta) >= 0.05)
-                                ? (0.35 * slopeDiff * dtH * Math.exp(-dtH / 1.25))
+                                ? (0.28 * slopeDiff * dtH * Math.exp(-dtH / 1.1))
                                 : 0;
                             hPred = rawNow + scaledDelta + interRainSat + interRainExtra + assimOffset + slopeCorr;
                             if (hPred < minAllowed) hPred = minAllowed;
