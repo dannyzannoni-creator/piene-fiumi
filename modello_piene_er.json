@@ -1,0 +1,2924 @@
+{
+  "version": "3.1-hybrid-rain-muskingum-calibrated-sigma",
+  "trainedAt": "2026-12-09T19:56:51.676Z",
+  "sourceDir": "Eventi Precedenti",
+  "rainfallSource": "OpenData ARPAE-SIMC (B13011 15-min IDW)",
+  "eventsFiles": [
+    "12 novembre 2026/Santerno_06_12_2026.xlsx",
+    "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+    "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+    "14 Marzo 2025/Senio_14_03_2025.xlsx",
+    "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+    "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+    "25 Dicembre 2025/Lamone 25_12_25.xlsx",
+    "25 Dicembre 2025/Santerno 25_12_25.xlsx",
+    "25 Dicembre 2025/Senio 25_12_25.xlsx",
+    "25 Dicembre 2025/Sillaro 25_12_25.xlsx"
+  ],
+  "summary": {
+    "totalFiles": 10,
+    "trainedNodes": 25,
+    "directCalibratedNodes": 24,
+    "headwatersRainCalibrated": 5,
+    "hybridRainReaches": 7,
+    "avgR2": 0.9146,
+    "avgRmseMeters": 0.279,
+    "avgPeakMaeMeters": 0.345
+  },
+  "topologicalOrder": [
+    "3037",
+    "3217",
+    "3214",
+    "3195",
+    "3176",
+    "3189",
+    "3204",
+    "3200",
+    "53462",
+    "3194",
+    "5563",
+    "3057",
+    "3105",
+    "53229",
+    "3135",
+    "3136",
+    "3137",
+    "13040",
+    "5439",
+    "3103",
+    "3143",
+    "3140",
+    "3133",
+    "3134",
+    "53224",
+    "3102",
+    "3156",
+    "3131",
+    "3132",
+    "5304"
+  ],
+  "headwaters": {
+    "3037": {
+      "stationId": "3037",
+      "stationName": "Marradi",
+      "basinName": "Lamone",
+      "rainKey": "hw_3037",
+      "recessionTauH": 14.31,
+      "hMinObs": 0.18,
+      "hMaxObs": 3.03,
+      "nEvents": 3,
+      "rainRunoff": {
+        "rainKey": "hw_3037",
+        "s50": 130,
+        "tSoilH": 48,
+        "tauHours": 0,
+        "tResH": 1.5,
+        "gamma": 1.25,
+        "intercept": 0.6359,
+        "coef": 1.5751,
+        "r2": 0.4704,
+        "rmse": 0.366,
+        "loocvRmse": 0.565,
+        "peakMae": 0.459,
+        "nEvents": 3,
+        "nPoints": 691
+      }
+    },
+    "3195": {
+      "stationId": "3195",
+      "stationName": "Modigliana",
+      "basinName": "Lamone",
+      "rainKey": "hw_3195",
+      "recessionTauH": 15.33,
+      "hMinObs": 0.23,
+      "hMaxObs": 2.31,
+      "nEvents": 3,
+      "rainRunoff": {
+        "rainKey": "hw_3195",
+        "s50": 130,
+        "tSoilH": 48,
+        "tauHours": 0.5,
+        "tResH": 6.5,
+        "gamma": 0.75,
+        "intercept": 0.469,
+        "coef": 1.6282,
+        "r2": 0.4238,
+        "rmse": 0.259,
+        "loocvRmse": 0.322,
+        "peakMae": 0.593,
+        "nEvents": 3,
+        "nPoints": 569
+      }
+    },
+    "5563": {
+      "stationId": "5563",
+      "stationName": "Casola Valsenio",
+      "basinName": "Senio",
+      "rainKey": "hw_5563",
+      "recessionTauH": 16.59,
+      "hMinObs": -1.73,
+      "hMaxObs": 0.36,
+      "nEvents": 2,
+      "rainRunoff": {
+        "rainKey": "hw_5563",
+        "s50": 20,
+        "tSoilH": 48,
+        "tauHours": 0.5,
+        "tResH": 4,
+        "gamma": 1,
+        "intercept": -1.2757,
+        "coef": 1.3618,
+        "r2": 0.5893,
+        "rmse": 0.275,
+        "loocvRmse": 0.487,
+        "peakMae": 0.37,
+        "nEvents": 2,
+        "nPoints": 490
+      }
+    },
+    "13040": {
+      "stationId": "13040",
+      "stationName": "Firenzuola idro",
+      "basinName": "Santerno",
+      "rainKey": "hw_13040",
+      "recessionTauH": 4.33,
+      "hMinObs": 0.57,
+      "hMaxObs": 3.99,
+      "nEvents": 3,
+      "rainRunoff": {
+        "rainKey": "hw_13040",
+        "s50": 130,
+        "tSoilH": 48,
+        "tauHours": 0.5,
+        "tResH": 2.5,
+        "gamma": 0.75,
+        "intercept": 0.8862,
+        "coef": 2.6901,
+        "r2": 0.5742,
+        "rmse": 0.354,
+        "loocvRmse": 0.503,
+        "peakMae": 0.764,
+        "nEvents": 3,
+        "nPoints": 691
+      }
+    },
+    "53224": {
+      "stationId": "53224",
+      "stationName": "Marzocchina",
+      "basinName": "Sillaro",
+      "rainKey": "hw_53224",
+      "recessionTauH": 18,
+      "hMinObs": 0.63,
+      "hMaxObs": 2.11,
+      "nEvents": 1,
+      "rainRunoff": {
+        "rainKey": "hw_53224",
+        "s50": 80,
+        "tSoilH": 24,
+        "tauHours": 0.5,
+        "tResH": 0.75,
+        "gamma": 0.75,
+        "intercept": 0.7278,
+        "coef": 2.0991,
+        "r2": 0.9758,
+        "rmse": 0.075,
+        "loocvRmse": null,
+        "peakMae": 0.067,
+        "nEvents": 1,
+        "nPoints": 293
+      }
+    }
+  },
+  "nodes": {
+    "3057": {
+      "targetId": "3057",
+      "targetName": "Tebano",
+      "mode": "hybrid_muskingum_rain",
+      "parents": [
+        {
+          "id": "5563",
+          "name": "Casola Valsenio",
+          "lagHours": 0.75,
+          "kHours": 1,
+          "gamma": 1,
+          "hRef": -1.78,
+          "coef": 1.6772
+        }
+      ],
+      "lateralRain": {
+        "rainKey": "Senio",
+        "s50": 60,
+        "tSoilH": 48,
+        "tauHours": 1.5,
+        "tResH": 3,
+        "coef": 3.7986
+      },
+      "intercept": 0.8008,
+      "tauEffectiveHours": 1.45,
+      "rmse": 0.299,
+      "loocvRmse": 0.335,
+      "r2": 0.9452,
+      "peakMae": 0.105,
+      "nEvents": 2,
+      "nPoints": 484,
+      "hMinObs": 0.51,
+      "hMaxObs": 5.77,
+      "events": [
+        "14 Marzo 2025/Senio_14_03_2025.xlsx",
+        "25 Dicembre 2025/Senio 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "14 Marzo 2025/Senio_14_03_2025.xlsx",
+          "obsPeak": 5.45,
+          "predPeak": 5.55,
+          "peakErr": 0.1,
+          "dtPeakPredH": -6.5
+        },
+        {
+          "event": "25 Dicembre 2025/Senio 25_12_25.xlsx",
+          "obsPeak": 5.77,
+          "predPeak": 5.88,
+          "peakErr": 0.11,
+          "dtPeakPredH": 1.25
+        }
+      ]
+    },
+    "3102": {
+      "targetId": "3102",
+      "targetName": "Castel San Pietro",
+      "mode": "single_muskingum_power",
+      "parents": [
+        {
+          "id": "53224",
+          "name": "Marzocchina",
+          "lagHours": 0.25,
+          "kHours": 1,
+          "gamma": 0.8,
+          "hRef": 0.56,
+          "coef": 0.4503
+        }
+      ],
+      "lateralRain": null,
+      "intercept": 0.7892,
+      "tauEffectiveHours": 0.95,
+      "rmse": 0.04,
+      "loocvRmse": null,
+      "r2": 0.9558,
+      "peakMae": 0.146,
+      "nEvents": 1,
+      "nPoints": 292,
+      "hMinObs": 0.79,
+      "hMaxObs": 1.55,
+      "events": [
+        "25 Dicembre 2025/Sillaro 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "25 Dicembre 2025/Sillaro 25_12_25.xlsx",
+          "obsPeak": 1.55,
+          "predPeak": 1.4,
+          "peakErr": -0.15,
+          "dtPeakPredH": 0.5
+        }
+      ]
+    },
+    "3103": {
+      "targetId": "3103",
+      "targetName": "Codrignano",
+      "mode": "single_muskingum_power",
+      "parents": [
+        {
+          "id": "5439",
+          "name": "Borgo Tossignano",
+          "lagHours": 0.25,
+          "kHours": 0,
+          "gamma": 1.15,
+          "hRef": -0.01,
+          "coef": 0.498
+        }
+      ],
+      "lateralRain": null,
+      "intercept": 0.0969,
+      "tauEffectiveHours": 0.25,
+      "rmse": 0.148,
+      "loocvRmse": 0.206,
+      "r2": 0.7476,
+      "peakMae": 0.02,
+      "nEvents": 3,
+      "nPoints": 688,
+      "hMinObs": -0.07,
+      "hMaxObs": 1.43,
+      "events": [
+        "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+        "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+        "25 Dicembre 2025/Santerno 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+          "obsPeak": 1.43,
+          "predPeak": 1.42,
+          "peakErr": -0.01,
+          "dtPeakPredH": -0.5
+        },
+        {
+          "event": "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+          "obsPeak": 1.36,
+          "predPeak": 1.34,
+          "peakErr": -0.02,
+          "dtPeakPredH": 0.5
+        },
+        {
+          "event": "25 Dicembre 2025/Santerno 25_12_25.xlsx",
+          "obsPeak": 0.63,
+          "predPeak": 0.66,
+          "peakErr": 0.03,
+          "dtPeakPredH": 2.75
+        }
+      ]
+    },
+    "3105": {
+      "targetId": "3105",
+      "targetName": "Castelbolognese",
+      "mode": "single_muskingum_power",
+      "parents": [
+        {
+          "id": "3057",
+          "name": "Tebano",
+          "lagHours": 0.75,
+          "kHours": 1,
+          "gamma": 1.15,
+          "hRef": 0.46,
+          "coef": 0.9469
+        }
+      ],
+      "lateralRain": null,
+      "intercept": -0.5305,
+      "tauEffectiveHours": 1.45,
+      "rmse": 0.18,
+      "loocvRmse": 0.206,
+      "r2": 0.9879,
+      "peakMae": 0.311,
+      "nEvents": 2,
+      "nPoints": 484,
+      "hMinObs": -0.27,
+      "hMaxObs": 5.53,
+      "events": [
+        "14 Marzo 2025/Senio_14_03_2025.xlsx",
+        "25 Dicembre 2025/Senio 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "14 Marzo 2025/Senio_14_03_2025.xlsx",
+          "obsPeak": 5.1,
+          "predPeak": 5.39,
+          "peakErr": 0.29,
+          "dtPeakPredH": 0.25
+        },
+        {
+          "event": "25 Dicembre 2025/Senio 25_12_25.xlsx",
+          "obsPeak": 5.53,
+          "predPeak": 5.86,
+          "peakErr": 0.33,
+          "dtPeakPredH": -1.5
+        }
+      ]
+    },
+    "3131": {
+      "targetId": "3131",
+      "targetName": "Sesto Imolese",
+      "mode": "single_muskingum_power",
+      "parents": [
+        {
+          "id": "3102",
+          "name": "Castel San Pietro",
+          "lagHours": 3.5,
+          "kHours": 0.5,
+          "gamma": 0.65,
+          "hRef": 0.74,
+          "coef": 8.4304
+        }
+      ],
+      "lateralRain": null,
+      "intercept": 7.4882,
+      "tauEffectiveHours": 3.85,
+      "rmse": 0.285,
+      "loocvRmse": null,
+      "r2": 0.9643,
+      "peakMae": 0.727,
+      "nEvents": 1,
+      "nPoints": 279,
+      "hMinObs": 8.2,
+      "hMaxObs": 13.88,
+      "events": [
+        "25 Dicembre 2025/Sillaro 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "25 Dicembre 2025/Sillaro 25_12_25.xlsx",
+          "obsPeak": 13.88,
+          "predPeak": 14.61,
+          "peakErr": 0.73,
+          "dtPeakPredH": -0.75
+        }
+      ]
+    },
+    "3132": {
+      "targetId": "3132",
+      "targetName": "Portonovo",
+      "mode": "single_muskingum_power",
+      "parents": [
+        {
+          "id": "3131",
+          "name": "Sesto Imolese",
+          "lagHours": 1.75,
+          "kHours": 1,
+          "gamma": 0.9,
+          "hRef": 8.15,
+          "coef": 1.1921
+        }
+      ],
+      "lateralRain": null,
+      "intercept": 6.6745,
+      "tauEffectiveHours": 2.45,
+      "rmse": 0.13,
+      "loocvRmse": null,
+      "r2": 0.9936,
+      "peakMae": 0.091,
+      "nEvents": 1,
+      "nPoints": 286,
+      "hMinObs": 6.41,
+      "hMaxObs": 12.42,
+      "events": [
+        "25 Dicembre 2025/Sillaro 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "25 Dicembre 2025/Sillaro 25_12_25.xlsx",
+          "obsPeak": 12.42,
+          "predPeak": 12.33,
+          "peakErr": -0.09,
+          "dtPeakPredH": 1
+        }
+      ],
+      "fallbacks": [
+        {
+          "targetId": "3132",
+          "targetName": "Portonovo",
+          "mode": "hybrid_muskingum_rain",
+          "parents": [
+            {
+              "id": "3102",
+              "name": "Castel San Pietro",
+              "lagHours": 5.75,
+              "kHours": 1,
+              "gamma": 0.65,
+              "hRef": 0.74,
+              "coef": 7.0647
+            }
+          ],
+          "lateralRain": {
+            "rainKey": "Sillaro",
+            "s50": 100,
+            "tSoilH": 48,
+            "tauHours": 3,
+            "tResH": 1.5,
+            "coef": 1.4825
+          },
+          "intercept": 6.6381,
+          "tauEffectiveHours": 6.45,
+          "rmse": 0.298,
+          "loocvRmse": null,
+          "r2": 0.9537,
+          "peakMae": 0.312,
+          "nEvents": 1,
+          "nPoints": 270,
+          "hMinObs": 6.41,
+          "hMaxObs": 12.42,
+          "events": [
+            "25 Dicembre 2025/Sillaro 25_12_25.xlsx"
+          ],
+          "diagnostics": [
+            {
+              "event": "25 Dicembre 2025/Sillaro 25_12_25.xlsx",
+              "obsPeak": 12.42,
+              "predPeak": 12.73,
+              "peakErr": 0.31,
+              "dtPeakPredH": 0.25
+            }
+          ]
+        }
+      ]
+    },
+    "3133": {
+      "targetId": "3133",
+      "targetName": "S. Agata",
+      "mode": "single_muskingum_power",
+      "parents": [
+        {
+          "id": "3140",
+          "name": "Mordano",
+          "lagHours": 0.25,
+          "kHours": 2.5,
+          "gamma": 1,
+          "hRef": 3.5,
+          "coef": 1.1657
+        }
+      ],
+      "lateralRain": null,
+      "intercept": 4.2568,
+      "tauEffectiveHours": 2,
+      "rmse": 0.29,
+      "loocvRmse": 0.363,
+      "r2": 0.9885,
+      "peakMae": 0.204,
+      "nEvents": 4,
+      "nPoints": 815,
+      "hMinObs": 4.66,
+      "hMaxObs": 13.51,
+      "events": [
+        "12 novembre 2026/Santerno_06_12_2026.xlsx",
+        "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+        "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+        "25 Dicembre 2025/Santerno 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "12 novembre 2026/Santerno_06_12_2026.xlsx",
+          "obsPeak": 11.98,
+          "predPeak": 12.09,
+          "peakErr": 0.11,
+          "dtPeakPredH": 0.5
+        },
+        {
+          "event": "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+          "obsPeak": 13.23,
+          "predPeak": 12.92,
+          "peakErr": -0.31,
+          "dtPeakPredH": 0.75
+        },
+        {
+          "event": "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+          "obsPeak": 13.51,
+          "predPeak": 13.84,
+          "peakErr": 0.33,
+          "dtPeakPredH": 1.75
+        },
+        {
+          "event": "25 Dicembre 2025/Santerno 25_12_25.xlsx",
+          "obsPeak": 12.87,
+          "predPeak": 12.81,
+          "peakErr": -0.06,
+          "dtPeakPredH": 1
+        }
+      ],
+      "fallbacks": [
+        {
+          "targetId": "3133",
+          "targetName": "S. Agata",
+          "mode": "single_muskingum_power",
+          "parents": [
+            {
+              "id": "3143",
+              "name": "Imola",
+              "lagHours": 3.25,
+              "kHours": 2.5,
+              "gamma": 0.65,
+              "hRef": -2.43,
+              "coef": 10.2961
+            }
+          ],
+          "lateralRain": null,
+          "intercept": -15.315,
+          "tauEffectiveHours": 5,
+          "rmse": 0.5,
+          "loocvRmse": 0.632,
+          "r2": 0.9544,
+          "peakMae": 0.8,
+          "nEvents": 3,
+          "nPoints": 652,
+          "hMinObs": 4.66,
+          "hMaxObs": 13.51,
+          "events": [
+            "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+            "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+            "25 Dicembre 2025/Santerno 25_12_25.xlsx"
+          ],
+          "diagnostics": [
+            {
+              "event": "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+              "obsPeak": 13.23,
+              "predPeak": 14.48,
+              "peakErr": 1.25,
+              "dtPeakPredH": -8.75
+            },
+            {
+              "event": "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+              "obsPeak": 13.51,
+              "predPeak": 14.36,
+              "peakErr": 0.85,
+              "dtPeakPredH": -1
+            },
+            {
+              "event": "25 Dicembre 2025/Santerno 25_12_25.xlsx",
+              "obsPeak": 12.87,
+              "predPeak": 12.57,
+              "peakErr": -0.3,
+              "dtPeakPredH": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    "3134": {
+      "targetId": "3134",
+      "targetName": "S. Bernardino",
+      "mode": "single_muskingum_power",
+      "parents": [
+        {
+          "id": "3133",
+          "name": "S. Agata",
+          "lagHours": 1.25,
+          "kHours": 1.5,
+          "gamma": 0.65,
+          "hRef": 4.61,
+          "coef": 2.3138
+        }
+      ],
+      "lateralRain": null,
+      "intercept": 3.1442,
+      "tauEffectiveHours": 2.3,
+      "rmse": 0.174,
+      "loocvRmse": 0.185,
+      "r2": 0.996,
+      "peakMae": 0.057,
+      "nEvents": 4,
+      "nPoints": 799,
+      "hMinObs": 3.41,
+      "hMaxObs": 12.6,
+      "events": [
+        "12 novembre 2026/Santerno_06_12_2026.xlsx",
+        "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+        "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+        "25 Dicembre 2025/Santerno 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "12 novembre 2026/Santerno_06_12_2026.xlsx",
+          "obsPeak": 11.43,
+          "predPeak": 11.39,
+          "peakErr": -0.04,
+          "dtPeakPredH": 0.25
+        },
+        {
+          "event": "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+          "obsPeak": 12.43,
+          "predPeak": 12.48,
+          "peakErr": 0.05,
+          "dtPeakPredH": 1.75
+        },
+        {
+          "event": "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+          "obsPeak": 12.6,
+          "predPeak": 12.69,
+          "peakErr": 0.09,
+          "dtPeakPredH": 1.5
+        },
+        {
+          "event": "25 Dicembre 2025/Santerno 25_12_25.xlsx",
+          "obsPeak": 12.27,
+          "predPeak": 12.22,
+          "peakErr": -0.05,
+          "dtPeakPredH": 1.5
+        }
+      ],
+      "fallbacks": [
+        {
+          "targetId": "3134",
+          "targetName": "S. Bernardino",
+          "mode": "single_muskingum_power",
+          "parents": [
+            {
+              "id": "3140",
+              "name": "Mordano",
+              "lagHours": 2.75,
+              "kHours": 2.5,
+              "gamma": 0.65,
+              "hRef": 3.5,
+              "coef": 2.6264
+            }
+          ],
+          "lateralRain": null,
+          "intercept": 2.6163,
+          "tauEffectiveHours": 4.5,
+          "rmse": 0.35,
+          "loocvRmse": 0.406,
+          "r2": 0.9826,
+          "peakMae": 0.199,
+          "nEvents": 4,
+          "nPoints": 775,
+          "hMinObs": 3.41,
+          "hMaxObs": 12.6,
+          "events": [
+            "12 novembre 2026/Santerno_06_12_2026.xlsx",
+            "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+            "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+            "25 Dicembre 2025/Santerno 25_12_25.xlsx"
+          ],
+          "diagnostics": [
+            {
+              "event": "12 novembre 2026/Santerno_06_12_2026.xlsx",
+              "obsPeak": 11.43,
+              "predPeak": 11.68,
+              "peakErr": 0.25,
+              "dtPeakPredH": 0
+            },
+            {
+              "event": "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+              "obsPeak": 12.43,
+              "predPeak": 12.29,
+              "peakErr": -0.14,
+              "dtPeakPredH": 2.75
+            },
+            {
+              "event": "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+              "obsPeak": 12.6,
+              "predPeak": 12.95,
+              "peakErr": 0.35,
+              "dtPeakPredH": 2.25
+            },
+            {
+              "event": "25 Dicembre 2025/Santerno 25_12_25.xlsx",
+              "obsPeak": 12.27,
+              "predPeak": 12.21,
+              "peakErr": -0.06,
+              "dtPeakPredH": 2.25
+            }
+          ]
+        }
+      ]
+    },
+    "3135": {
+      "targetId": "3135",
+      "targetName": "Cotignola",
+      "mode": "hybrid_muskingum_rain",
+      "parents": [
+        {
+          "id": "53229",
+          "name": "Ponte Felisio",
+          "lagHours": 1,
+          "kHours": 1.5,
+          "gamma": 0.65,
+          "hRef": 0.35,
+          "coef": 2.2598
+        }
+      ],
+      "lateralRain": {
+        "rainKey": "Senio",
+        "s50": 100,
+        "tSoilH": 48,
+        "tauHours": 3,
+        "tResH": 5,
+        "coef": 2.7186
+      },
+      "intercept": 7.7369,
+      "tauEffectiveHours": 2.05,
+      "rmse": 0.248,
+      "loocvRmse": 0.478,
+      "r2": 0.9838,
+      "peakMae": 0.166,
+      "nEvents": 2,
+      "nPoints": 482,
+      "hMinObs": 8.08,
+      "hMaxObs": 15.86,
+      "events": [
+        "14 Marzo 2025/Senio_14_03_2025.xlsx",
+        "25 Dicembre 2025/Senio 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "14 Marzo 2025/Senio_14_03_2025.xlsx",
+          "obsPeak": 15.01,
+          "predPeak": 15.29,
+          "peakErr": 0.28,
+          "dtPeakPredH": 0
+        },
+        {
+          "event": "25 Dicembre 2025/Senio 25_12_25.xlsx",
+          "obsPeak": 15.86,
+          "predPeak": 15.91,
+          "peakErr": 0.05,
+          "dtPeakPredH": -0.5
+        }
+      ],
+      "fallbacks": [
+        {
+          "targetId": "3135",
+          "targetName": "Cotignola",
+          "mode": "single_muskingum_power",
+          "parents": [
+            {
+              "id": "3105",
+              "name": "Castelbolognese",
+              "lagHours": 1.75,
+              "kHours": 2.5,
+              "gamma": 0.65,
+              "hRef": -0.32,
+              "coef": 2.3496
+            }
+          ],
+          "lateralRain": null,
+          "intercept": 8.6835,
+          "tauEffectiveHours": 3.5,
+          "rmse": 0.483,
+          "loocvRmse": 0.705,
+          "r2": 0.9352,
+          "peakMae": 0.352,
+          "nEvents": 2,
+          "nPoints": 476,
+          "hMinObs": 8.08,
+          "hMaxObs": 15.86,
+          "events": [
+            "14 Marzo 2025/Senio_14_03_2025.xlsx",
+            "25 Dicembre 2025/Senio 25_12_25.xlsx"
+          ],
+          "diagnostics": [
+            {
+              "event": "14 Marzo 2025/Senio_14_03_2025.xlsx",
+              "obsPeak": 15.01,
+              "predPeak": 15.63,
+              "peakErr": 0.62,
+              "dtPeakPredH": 1
+            },
+            {
+              "event": "25 Dicembre 2025/Senio 25_12_25.xlsx",
+              "obsPeak": 15.86,
+              "predPeak": 15.94,
+              "peakErr": 0.08,
+              "dtPeakPredH": 0
+            }
+          ]
+        }
+      ]
+    },
+    "3136": {
+      "targetId": "3136",
+      "targetName": "Fusignano",
+      "mode": "single_muskingum_power",
+      "parents": [
+        {
+          "id": "3135",
+          "name": "Cotignola",
+          "lagHours": 2,
+          "kHours": 1.5,
+          "gamma": 1,
+          "hRef": 8.03,
+          "coef": 1.093
+        }
+      ],
+      "lateralRain": null,
+      "intercept": 4.0318,
+      "tauEffectiveHours": 3.05,
+      "rmse": 0.316,
+      "loocvRmse": 0.52,
+      "r2": 0.9811,
+      "peakMae": 0.426,
+      "nEvents": 2,
+      "nPoints": 474,
+      "hMinObs": 4.23,
+      "hMaxObs": 12.12,
+      "events": [
+        "14 Marzo 2025/Senio_14_03_2025.xlsx",
+        "25 Dicembre 2025/Senio 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "14 Marzo 2025/Senio_14_03_2025.xlsx",
+          "obsPeak": 12.07,
+          "predPeak": 11.63,
+          "peakErr": -0.44,
+          "dtPeakPredH": 1.25
+        },
+        {
+          "event": "25 Dicembre 2025/Senio 25_12_25.xlsx",
+          "obsPeak": 12.12,
+          "predPeak": 12.53,
+          "peakErr": 0.41,
+          "dtPeakPredH": 1.25
+        }
+      ]
+    },
+    "3137": {
+      "targetId": "3137",
+      "targetName": "Alfonsine",
+      "mode": "single_muskingum_power",
+      "parents": [
+        {
+          "id": "3136",
+          "name": "Fusignano",
+          "lagHours": 1.25,
+          "kHours": 1,
+          "gamma": 1,
+          "hRef": 4.18,
+          "coef": 0.9263
+        }
+      ],
+      "lateralRain": null,
+      "intercept": 4.7571,
+      "tauEffectiveHours": 1.95,
+      "rmse": 0.239,
+      "loocvRmse": 0.455,
+      "r2": 0.9891,
+      "peakMae": 0.108,
+      "nEvents": 2,
+      "nPoints": 480,
+      "hMinObs": 4.68,
+      "hMaxObs": 12.22,
+      "events": [
+        "14 Marzo 2025/Senio_14_03_2025.xlsx",
+        "25 Dicembre 2025/Senio 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "14 Marzo 2025/Senio_14_03_2025.xlsx",
+          "obsPeak": 12.22,
+          "predPeak": 12.04,
+          "peakErr": -0.18,
+          "dtPeakPredH": 1.25
+        },
+        {
+          "event": "25 Dicembre 2025/Senio 25_12_25.xlsx",
+          "obsPeak": 12.11,
+          "predPeak": 12.08,
+          "peakErr": -0.03,
+          "dtPeakPredH": 1
+        }
+      ]
+    },
+    "3140": {
+      "targetId": "3140",
+      "targetName": "Mordano",
+      "mode": "hybrid_muskingum_rain",
+      "parents": [
+        {
+          "id": "3143",
+          "name": "Imola",
+          "lagHours": 1.25,
+          "kHours": 2.5,
+          "gamma": 0.65,
+          "hRef": -2.43,
+          "coef": 7.7903
+        }
+      ],
+      "lateralRain": {
+        "rainKey": "Santerno",
+        "s50": 25,
+        "tSoilH": 48,
+        "tauHours": 3,
+        "tResH": 5,
+        "coef": 1.4604
+      },
+      "intercept": -11.2498,
+      "tauEffectiveHours": 3,
+      "rmse": 0.41,
+      "loocvRmse": 0.723,
+      "r2": 0.9594,
+      "peakMae": 0.754,
+      "nEvents": 3,
+      "nPoints": 676,
+      "hMinObs": 3.55,
+      "hMaxObs": 11.89,
+      "events": [
+        "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+        "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+        "25 Dicembre 2025/Santerno 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+          "obsPeak": 11.04,
+          "predPeak": 11.93,
+          "peakErr": 0.89,
+          "dtPeakPredH": -9.5
+        },
+        {
+          "event": "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+          "obsPeak": 11.89,
+          "predPeak": 12.95,
+          "peakErr": 1.06,
+          "dtPeakPredH": 0
+        },
+        {
+          "event": "25 Dicembre 2025/Santerno 25_12_25.xlsx",
+          "obsPeak": 10.98,
+          "predPeak": 10.66,
+          "peakErr": -0.32,
+          "dtPeakPredH": 1
+        }
+      ]
+    },
+    "3143": {
+      "targetId": "3143",
+      "targetName": "Imola",
+      "mode": "multi_upstream_muskingum",
+      "parents": [
+        {
+          "id": "3103",
+          "name": "Codrignano",
+          "lagHours": 0.25,
+          "kHours": 0,
+          "gamma": 1,
+          "hRef": -0.12,
+          "coef": 0.1773
+        },
+        {
+          "id": "5439",
+          "name": "Borgo Tossignano",
+          "lagHours": 0.75,
+          "kHours": 1.5,
+          "gamma": 1,
+          "hRef": -0.01,
+          "coef": 1.0723
+        }
+      ],
+      "lateralRain": null,
+      "intercept": 0.7386,
+      "tauEffectiveHours": 0.25,
+      "rmse": 0.234,
+      "loocvRmse": 0.296,
+      "r2": 0.8313,
+      "peakMae": 0.24,
+      "nEvents": 3,
+      "nPoints": 682,
+      "hMinObs": -2.38,
+      "hMaxObs": 3.19,
+      "events": [
+        "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+        "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+        "25 Dicembre 2025/Santerno 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+          "obsPeak": 2.93,
+          "predPeak": 3.14,
+          "peakErr": 0.21,
+          "dtPeakPredH": -0.5
+        },
+        {
+          "event": "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+          "obsPeak": 3.19,
+          "predPeak": 2.91,
+          "peakErr": -0.28,
+          "dtPeakPredH": -0.5
+        },
+        {
+          "event": "25 Dicembre 2025/Santerno 25_12_25.xlsx",
+          "obsPeak": 2.26,
+          "predPeak": 2.03,
+          "peakErr": -0.23,
+          "dtPeakPredH": 2.5
+        }
+      ],
+      "fallbacks": [
+        {
+          "targetId": "3143",
+          "targetName": "Imola",
+          "mode": "single_muskingum_power",
+          "parents": [
+            {
+              "id": "3103",
+              "name": "Codrignano",
+              "lagHours": 0.75,
+              "kHours": 1.5,
+              "gamma": 1,
+              "hRef": -0.12,
+              "coef": 1.5495
+            }
+          ],
+          "lateralRain": null,
+          "intercept": 0.7614,
+          "tauEffectiveHours": 1.8,
+          "rmse": 0.355,
+          "loocvRmse": 0.491,
+          "r2": 0.6119,
+          "peakMae": 0.286,
+          "nEvents": 3,
+          "nPoints": 682,
+          "hMinObs": -2.38,
+          "hMaxObs": 3.19,
+          "events": [
+            "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+            "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+            "25 Dicembre 2025/Santerno 25_12_25.xlsx"
+          ],
+          "diagnostics": [
+            {
+              "event": "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+              "obsPeak": 2.93,
+              "predPeak": 2.95,
+              "peakErr": 0.02,
+              "dtPeakPredH": 0
+            },
+            {
+              "event": "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+              "obsPeak": 3.19,
+              "predPeak": 2.74,
+              "peakErr": -0.45,
+              "dtPeakPredH": 0
+            },
+            {
+              "event": "25 Dicembre 2025/Santerno 25_12_25.xlsx",
+              "obsPeak": 2.26,
+              "predPeak": 1.87,
+              "peakErr": -0.39,
+              "dtPeakPredH": 3
+            }
+          ]
+        },
+        {
+          "targetId": "3143",
+          "targetName": "Imola",
+          "mode": "single_muskingum_power",
+          "parents": [
+            {
+              "id": "5439",
+              "name": "Borgo Tossignano",
+              "lagHours": 0.25,
+              "kHours": 1,
+              "gamma": 0.8,
+              "hRef": -0.01,
+              "coef": 1.3996
+            }
+          ],
+          "lateralRain": null,
+          "intercept": 0.5605,
+          "tauEffectiveHours": 0.95,
+          "rmse": 0.215,
+          "loocvRmse": 0.231,
+          "r2": 0.8615,
+          "peakMae": 0.188,
+          "nEvents": 3,
+          "nPoints": 688,
+          "hMinObs": -2.38,
+          "hMaxObs": 3.19,
+          "events": [
+            "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+            "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+            "25 Dicembre 2025/Santerno 25_12_25.xlsx"
+          ],
+          "diagnostics": [
+            {
+              "event": "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+              "obsPeak": 2.93,
+              "predPeak": 3.06,
+              "peakErr": 0.13,
+              "dtPeakPredH": -1
+            },
+            {
+              "event": "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+              "obsPeak": 3.19,
+              "predPeak": 2.94,
+              "peakErr": -0.25,
+              "dtPeakPredH": -1
+            },
+            {
+              "event": "25 Dicembre 2025/Santerno 25_12_25.xlsx",
+              "obsPeak": 2.26,
+              "predPeak": 2.07,
+              "peakErr": -0.19,
+              "dtPeakPredH": 1.75
+            }
+          ]
+        },
+        {
+          "targetId": "3143",
+          "targetName": "Imola",
+          "mode": "single_muskingum_power",
+          "parents": [
+            {
+              "id": "5439",
+              "name": "Borgo Tossignano",
+              "lagHours": 0.25,
+              "kHours": 1,
+              "gamma": 0.8,
+              "hRef": -0.01,
+              "coef": 1.3996
+            }
+          ],
+          "lateralRain": null,
+          "intercept": 0.5605,
+          "tauEffectiveHours": 0.95,
+          "rmse": 0.215,
+          "loocvRmse": 0.231,
+          "r2": 0.8615,
+          "peakMae": 0.188,
+          "nEvents": 3,
+          "nPoints": 688,
+          "hMinObs": -2.38,
+          "hMaxObs": 3.19,
+          "events": [
+            "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+            "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+            "25 Dicembre 2025/Santerno 25_12_25.xlsx"
+          ],
+          "diagnostics": [
+            {
+              "event": "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+              "obsPeak": 2.93,
+              "predPeak": 3.06,
+              "peakErr": 0.13,
+              "dtPeakPredH": -1
+            },
+            {
+              "event": "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+              "obsPeak": 3.19,
+              "predPeak": 2.94,
+              "peakErr": -0.25,
+              "dtPeakPredH": -1
+            },
+            {
+              "event": "25 Dicembre 2025/Santerno 25_12_25.xlsx",
+              "obsPeak": 2.26,
+              "predPeak": 2.07,
+              "peakErr": -0.19,
+              "dtPeakPredH": 1.75
+            }
+          ]
+        }
+      ]
+    },
+    "3156": {
+      "targetId": "3156",
+      "targetName": "Correcchio Sillaro",
+      "mode": "single_muskingum_power",
+      "parents": [
+        {
+          "id": "3102",
+          "name": "Castel San Pietro",
+          "lagHours": 2.75,
+          "kHours": 1,
+          "gamma": 0.65,
+          "hRef": 0.74,
+          "coef": 8.5206
+        }
+      ],
+      "lateralRain": null,
+      "intercept": 15.9318,
+      "tauEffectiveHours": 3.45,
+      "rmse": 0.278,
+      "loocvRmse": null,
+      "r2": 0.967,
+      "peakMae": 0.5,
+      "nEvents": 1,
+      "nPoints": 282,
+      "hMinObs": 16.76,
+      "hMaxObs": 22.36,
+      "events": [
+        "25 Dicembre 2025/Sillaro 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "25 Dicembre 2025/Sillaro 25_12_25.xlsx",
+          "obsPeak": 22.36,
+          "predPeak": 22.86,
+          "peakErr": 0.5,
+          "dtPeakPredH": -1
+        }
+      ]
+    },
+    "3176": {
+      "targetId": "3176",
+      "targetName": "Rivalta RA",
+      "mode": "hybrid_muskingum_rain",
+      "parents": [
+        {
+          "id": "3195",
+          "name": "Modigliana",
+          "lagHours": 1.5,
+          "kHours": 0.5,
+          "gamma": 1,
+          "hRef": 0.18,
+          "coef": 2.3316
+        }
+      ],
+      "lateralRain": {
+        "rainKey": "Lamone",
+        "s50": 25,
+        "tSoilH": 48,
+        "tauHours": 3,
+        "tResH": 1.5,
+        "coef": 1.2455
+      },
+      "intercept": 0.429,
+      "tauEffectiveHours": 1.85,
+      "rmse": 0.431,
+      "loocvRmse": 0.494,
+      "r2": 0.8627,
+      "peakMae": 0.602,
+      "nEvents": 3,
+      "nPoints": 557,
+      "hMinObs": 0.25,
+      "hMaxObs": 6.57,
+      "events": [
+        "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+        "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+        "25 Dicembre 2025/Lamone 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+          "obsPeak": 4.55,
+          "predPeak": 4.84,
+          "peakErr": 0.29,
+          "dtPeakPredH": -1
+        },
+        {
+          "event": "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+          "obsPeak": 5.67,
+          "predPeak": 7.06,
+          "peakErr": 1.39,
+          "dtPeakPredH": 0
+        },
+        {
+          "event": "25 Dicembre 2025/Lamone 25_12_25.xlsx",
+          "obsPeak": 5.19,
+          "predPeak": 5.07,
+          "peakErr": -0.12,
+          "dtPeakPredH": -0.25
+        }
+      ]
+    },
+    "3189": {
+      "targetId": "3189",
+      "targetName": "Faenza",
+      "mode": "confluence_muskingum",
+      "parents": [
+        {
+          "id": "3217",
+          "name": "Strada Casale",
+          "lagHours": 6,
+          "kHours": 0.5,
+          "gamma": 1,
+          "hRef": 0.15,
+          "coef": 1.4072
+        },
+        {
+          "id": "3176",
+          "name": "Rivalta RA",
+          "lagHours": 0.75,
+          "kHours": 1,
+          "gamma": 1,
+          "hRef": 0.2,
+          "coef": 1.049
+        }
+      ],
+      "lateralRain": null,
+      "intercept": -1.062,
+      "tauEffectiveHours": 1.45,
+      "rmse": 0.398,
+      "loocvRmse": 0.504,
+      "r2": 0.9469,
+      "peakMae": 0.329,
+      "nEvents": 3,
+      "nPoints": 619,
+      "hMinObs": 0.09,
+      "hMaxObs": 7.84,
+      "events": [
+        "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+        "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+        "25 Dicembre 2025/Lamone 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+          "obsPeak": 6.14,
+          "predPeak": 6.62,
+          "peakErr": 0.48,
+          "dtPeakPredH": -0.75
+        },
+        {
+          "event": "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+          "obsPeak": 7.84,
+          "predPeak": 7.91,
+          "peakErr": 0.07,
+          "dtPeakPredH": -0.5
+        },
+        {
+          "event": "25 Dicembre 2025/Lamone 25_12_25.xlsx",
+          "obsPeak": 5.18,
+          "predPeak": 5.62,
+          "peakErr": 0.44,
+          "dtPeakPredH": 0
+        }
+      ],
+      "fallbacks": [
+        {
+          "targetId": "3189",
+          "targetName": "Faenza",
+          "mode": "single_muskingum_power",
+          "parents": [
+            {
+              "id": "3176",
+              "name": "Rivalta RA",
+              "lagHours": 0.75,
+              "kHours": 1.5,
+              "gamma": 1.15,
+              "hRef": 0.2,
+              "coef": 0.956
+            }
+          ],
+          "lateralRain": null,
+          "intercept": -0.057,
+          "tauEffectiveHours": 1.8,
+          "rmse": 0.622,
+          "loocvRmse": 0.784,
+          "r2": 0.8782,
+          "peakMae": 0.855,
+          "nEvents": 3,
+          "nPoints": 682,
+          "hMinObs": 0.09,
+          "hMaxObs": 7.84,
+          "events": [
+            "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+            "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+            "25 Dicembre 2025/Lamone 25_12_25.xlsx"
+          ],
+          "diagnostics": [
+            {
+              "event": "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+              "obsPeak": 6.14,
+              "predPeak": 4.74,
+              "peakErr": -1.4,
+              "dtPeakPredH": -2.75
+            },
+            {
+              "event": "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+              "obsPeak": 7.84,
+              "predPeak": 7.31,
+              "peakErr": -0.53,
+              "dtPeakPredH": -0.75
+            },
+            {
+              "event": "25 Dicembre 2025/Lamone 25_12_25.xlsx",
+              "obsPeak": 5.18,
+              "predPeak": 5.81,
+              "peakErr": 0.63,
+              "dtPeakPredH": 0
+            }
+          ]
+        },
+        {
+          "targetId": "3189",
+          "targetName": "Faenza",
+          "mode": "single_muskingum_power",
+          "parents": [
+            {
+              "id": "3214",
+              "name": "Sarna",
+              "lagHours": 1.5,
+              "kHours": 0.5,
+              "gamma": 1.15,
+              "hRef": -0.43,
+              "coef": 1.0034
+            }
+          ],
+          "lateralRain": null,
+          "intercept": -0.5402,
+          "tauEffectiveHours": 1.85,
+          "rmse": 0.761,
+          "loocvRmse": 0.787,
+          "r2": 0.7265,
+          "peakMae": 0.758,
+          "nEvents": 3,
+          "nPoints": 481,
+          "hMinObs": 0.09,
+          "hMaxObs": 7.84,
+          "events": [
+            "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+            "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+            "25 Dicembre 2025/Lamone 25_12_25.xlsx"
+          ],
+          "diagnostics": [
+            {
+              "event": "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+              "obsPeak": 6.14,
+              "predPeak": 5.06,
+              "peakErr": -1.08,
+              "dtPeakPredH": -7.25
+            },
+            {
+              "event": "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+              "obsPeak": 5.66,
+              "predPeak": 4.55,
+              "peakErr": -1.11,
+              "dtPeakPredH": -6.5
+            },
+            {
+              "event": "25 Dicembre 2025/Lamone 25_12_25.xlsx",
+              "obsPeak": 5.18,
+              "predPeak": 5.09,
+              "peakErr": -0.09,
+              "dtPeakPredH": 0.5
+            }
+          ]
+        },
+        {
+          "targetId": "3189",
+          "targetName": "Faenza",
+          "mode": "hybrid_muskingum_rain",
+          "parents": [
+            {
+              "id": "3217",
+              "name": "Strada Casale",
+              "lagHours": 2.75,
+              "kHours": 1.5,
+              "gamma": 1,
+              "hRef": 0.15,
+              "coef": 2.5077
+            }
+          ],
+          "lateralRain": {
+            "rainKey": "Lamone",
+            "s50": 60,
+            "tSoilH": 48,
+            "tauHours": 3,
+            "tResH": 3,
+            "coef": 2.4848
+          },
+          "intercept": -0.2861,
+          "tauEffectiveHours": 3.8,
+          "rmse": 0.554,
+          "loocvRmse": 1.223,
+          "r2": 0.9011,
+          "peakMae": 0.495,
+          "nEvents": 3,
+          "nPoints": 658,
+          "hMinObs": 0.09,
+          "hMaxObs": 7.84,
+          "events": [
+            "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+            "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+            "25 Dicembre 2025/Lamone 25_12_25.xlsx"
+          ],
+          "diagnostics": [
+            {
+              "event": "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+              "obsPeak": 6.14,
+              "predPeak": 6.58,
+              "peakErr": 0.44,
+              "dtPeakPredH": -2.75
+            },
+            {
+              "event": "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+              "obsPeak": 7.84,
+              "predPeak": 7.64,
+              "peakErr": -0.2,
+              "dtPeakPredH": -0.75
+            },
+            {
+              "event": "25 Dicembre 2025/Lamone 25_12_25.xlsx",
+              "obsPeak": 5.18,
+              "predPeak": 4.33,
+              "peakErr": -0.85,
+              "dtPeakPredH": 0
+            }
+          ]
+        }
+      ]
+    },
+    "3194": {
+      "targetId": "3194",
+      "targetName": "Mezzano",
+      "mode": "single_muskingum_power",
+      "parents": [
+        {
+          "id": "3200",
+          "name": "Pieve Cesato",
+          "lagHours": 2.5,
+          "kHours": 2.5,
+          "gamma": 0.9,
+          "hRef": 0.82,
+          "coef": 1.2583
+        }
+      ],
+      "lateralRain": null,
+      "intercept": 0.3948,
+      "tauEffectiveHours": 4.25,
+      "rmse": 0.291,
+      "loocvRmse": 0.386,
+      "r2": 0.9828,
+      "peakMae": 0.186,
+      "nEvents": 2,
+      "nPoints": 370,
+      "hMinObs": 0.67,
+      "hMaxObs": 8.62,
+      "events": [
+        "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+        "25 Dicembre 2025/Lamone 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+          "obsPeak": 8.62,
+          "predPeak": 8.94,
+          "peakErr": 0.32,
+          "dtPeakPredH": 3.25
+        },
+        {
+          "event": "25 Dicembre 2025/Lamone 25_12_25.xlsx",
+          "obsPeak": 8.09,
+          "predPeak": 8.15,
+          "peakErr": 0.06,
+          "dtPeakPredH": 1
+        }
+      ],
+      "note": "Calibrato su eventi ad argini integri (esclusa rotta Traversara 19/09/2024)"
+    },
+    "3200": {
+      "targetId": "3200",
+      "targetName": "Pieve Cesato",
+      "mode": "single_muskingum_power",
+      "parents": [
+        {
+          "id": "3204",
+          "name": "Reda",
+          "lagHours": 0.5,
+          "kHours": 1,
+          "gamma": 0.9,
+          "hRef": 0.89,
+          "coef": 1.3291
+        }
+      ],
+      "lateralRain": null,
+      "intercept": 0.6778,
+      "tauEffectiveHours": 1.2,
+      "rmse": 0.118,
+      "loocvRmse": 0.126,
+      "r2": 0.9979,
+      "peakMae": 0.098,
+      "nEvents": 3,
+      "nPoints": 685,
+      "hMinObs": 0.87,
+      "hMaxObs": 11.3,
+      "events": [
+        "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+        "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+        "25 Dicembre 2025/Lamone 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+          "obsPeak": 9.88,
+          "predPeak": 9.95,
+          "peakErr": 0.07,
+          "dtPeakPredH": 0.5
+        },
+        {
+          "event": "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+          "obsPeak": 11.3,
+          "predPeak": 11.48,
+          "peakErr": 0.18,
+          "dtPeakPredH": 0.5
+        },
+        {
+          "event": "25 Dicembre 2025/Lamone 25_12_25.xlsx",
+          "obsPeak": 8.61,
+          "predPeak": 8.56,
+          "peakErr": -0.05,
+          "dtPeakPredH": -0.25
+        }
+      ],
+      "fallbacks": [
+        {
+          "targetId": "3200",
+          "targetName": "Pieve Cesato",
+          "mode": "single_muskingum_power",
+          "parents": [
+            {
+              "id": "3189",
+              "name": "Faenza",
+              "lagHours": 1.25,
+              "kHours": 2.5,
+              "gamma": 0.65,
+              "hRef": 0.04,
+              "coef": 3.0747
+            }
+          ],
+          "lateralRain": null,
+          "intercept": 0.3711,
+          "tauEffectiveHours": 3,
+          "rmse": 0.255,
+          "loocvRmse": 0.288,
+          "r2": 0.99,
+          "peakMae": 0.15,
+          "nEvents": 3,
+          "nPoints": 676,
+          "hMinObs": 0.87,
+          "hMaxObs": 11.3,
+          "events": [
+            "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+            "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+            "25 Dicembre 2025/Lamone 25_12_25.xlsx"
+          ],
+          "diagnostics": [
+            {
+              "event": "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+              "obsPeak": 9.88,
+              "predPeak": 9.9,
+              "peakErr": 0.02,
+              "dtPeakPredH": 1
+            },
+            {
+              "event": "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+              "obsPeak": 11.3,
+              "predPeak": 11.26,
+              "peakErr": -0.04,
+              "dtPeakPredH": 1.5
+            },
+            {
+              "event": "25 Dicembre 2025/Lamone 25_12_25.xlsx",
+              "obsPeak": 8.61,
+              "predPeak": 9,
+              "peakErr": 0.39,
+              "dtPeakPredH": -0.25
+            }
+          ]
+        }
+      ]
+    },
+    "3204": {
+      "targetId": "3204",
+      "targetName": "Reda",
+      "mode": "single_muskingum_power",
+      "parents": [
+        {
+          "id": "3189",
+          "name": "Faenza",
+          "lagHours": 0.5,
+          "kHours": 1.5,
+          "gamma": 0.65,
+          "hRef": 0.04,
+          "coef": 2.8943
+        }
+      ],
+      "lateralRain": null,
+      "intercept": 0.3407,
+      "tauEffectiveHours": 1.55,
+      "rmse": 0.22,
+      "loocvRmse": 0.261,
+      "r2": 0.9918,
+      "peakMae": 0.315,
+      "nEvents": 3,
+      "nPoints": 685,
+      "hMinObs": 0.94,
+      "hMaxObs": 11.36,
+      "events": [
+        "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+        "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+        "25 Dicembre 2025/Lamone 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+          "obsPeak": 9.65,
+          "predPeak": 9.51,
+          "peakErr": -0.14,
+          "dtPeakPredH": 0.5
+        },
+        {
+          "event": "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+          "obsPeak": 11.36,
+          "predPeak": 10.98,
+          "peakErr": -0.38,
+          "dtPeakPredH": 1.25
+        },
+        {
+          "event": "25 Dicembre 2025/Lamone 25_12_25.xlsx",
+          "obsPeak": 8.18,
+          "predPeak": 8.61,
+          "peakErr": 0.43,
+          "dtPeakPredH": 0.25
+        }
+      ]
+    },
+    "3214": {
+      "targetId": "3214",
+      "targetName": "Sarna",
+      "mode": "hybrid_muskingum_rain",
+      "parents": [
+        {
+          "id": "3217",
+          "name": "Strada Casale",
+          "lagHours": 1.25,
+          "kHours": 0.5,
+          "gamma": 0.9,
+          "hRef": 0.15,
+          "coef": 2.0466
+        }
+      ],
+      "lateralRain": {
+        "rainKey": "Lamone",
+        "s50": 25,
+        "tSoilH": 48,
+        "tauHours": 3,
+        "tResH": 1.5,
+        "coef": 0.5671
+      },
+      "intercept": 0.2812,
+      "tauEffectiveHours": 1.6,
+      "rmse": 0.629,
+      "loocvRmse": 0.709,
+      "r2": 0.6081,
+      "peakMae": 0.692,
+      "nEvents": 3,
+      "nPoints": 477,
+      "hMinObs": -0.38,
+      "hMaxObs": 4.07,
+      "events": [
+        "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+        "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+        "25 Dicembre 2025/Lamone 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+          "obsPeak": 4.03,
+          "predPeak": 4.59,
+          "peakErr": 0.56,
+          "dtPeakPredH": 5.25
+        },
+        {
+          "event": "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+          "obsPeak": 3.97,
+          "predPeak": 4.82,
+          "peakErr": 0.85,
+          "dtPeakPredH": 12.5
+        },
+        {
+          "event": "25 Dicembre 2025/Lamone 25_12_25.xlsx",
+          "obsPeak": 4.07,
+          "predPeak": 3.41,
+          "peakErr": -0.66,
+          "dtPeakPredH": 0.25
+        }
+      ]
+    },
+    "3217": {
+      "targetId": "3217",
+      "targetName": "Strada Casale",
+      "mode": "hybrid_muskingum_rain",
+      "parents": [
+        {
+          "id": "3037",
+          "name": "Marradi",
+          "lagHours": 1.5,
+          "kHours": 0,
+          "gamma": 1,
+          "hRef": 0.13,
+          "coef": 0.7204
+        }
+      ],
+      "lateralRain": {
+        "rainKey": "Lamone",
+        "s50": 100,
+        "tSoilH": 48,
+        "tauHours": 0.5,
+        "tResH": 1.5,
+        "coef": 0.3805
+      },
+      "intercept": 0.2996,
+      "tauEffectiveHours": 1.5,
+      "rmse": 0.16,
+      "loocvRmse": 0.119,
+      "r2": 0.8561,
+      "peakMae": 0.447,
+      "nEvents": 3,
+      "nPoints": 673,
+      "hMinObs": 0.2,
+      "hMaxObs": 2.79,
+      "events": [
+        "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+        "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+        "25 Dicembre 2025/Lamone 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+          "obsPeak": 2.79,
+          "predPeak": 2.59,
+          "peakErr": -0.2,
+          "dtPeakPredH": 0
+        },
+        {
+          "event": "19 Settembre 2024/Lamone_19_09_2024.xlsx",
+          "obsPeak": 2.36,
+          "predPeak": 1.36,
+          "peakErr": -1,
+          "dtPeakPredH": 6.25
+        },
+        {
+          "event": "25 Dicembre 2025/Lamone 25_12_25.xlsx",
+          "obsPeak": 1.54,
+          "predPeak": 1.4,
+          "peakErr": -0.14,
+          "dtPeakPredH": -0.5
+        }
+      ]
+    },
+    "5304": {
+      "targetId": "5304",
+      "targetName": "Chiavica Bastia Sillaro",
+      "mode": "single_muskingum_power",
+      "parents": [
+        {
+          "id": "3132",
+          "name": "Portonovo",
+          "lagHours": 5,
+          "kHours": 2.5,
+          "gamma": 0.65,
+          "hRef": 6.36,
+          "coef": 1.0841
+        }
+      ],
+      "lateralRain": null,
+      "intercept": 3.8551,
+      "tauEffectiveHours": 6.75,
+      "rmse": 0.912,
+      "loocvRmse": null,
+      "r2": 0.5148,
+      "peakMae": 1.438,
+      "nEvents": 1,
+      "nPoints": 273,
+      "hMinObs": 3.64,
+      "hMaxObs": 8.68,
+      "events": [
+        "25 Dicembre 2025/Sillaro 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "25 Dicembre 2025/Sillaro 25_12_25.xlsx",
+          "obsPeak": 8.68,
+          "predPeak": 7.24,
+          "peakErr": -1.44,
+          "dtPeakPredH": 6
+        }
+      ]
+    },
+    "5439": {
+      "targetId": "5439",
+      "targetName": "Borgo Tossignano",
+      "mode": "hybrid_muskingum_rain",
+      "parents": [
+        {
+          "id": "13040",
+          "name": "Firenzuola idro",
+          "lagHours": 1,
+          "kHours": 0.5,
+          "gamma": 0.8,
+          "hRef": 0.52,
+          "coef": 0.8788
+        }
+      ],
+      "lateralRain": {
+        "rainKey": "Santerno",
+        "s50": 100,
+        "tSoilH": 48,
+        "tauHours": 0.5,
+        "tResH": 1.5,
+        "coef": 0.5593
+      },
+      "intercept": -0.1643,
+      "tauEffectiveHours": 1.35,
+      "rmse": 0.138,
+      "loocvRmse": 0.156,
+      "r2": 0.9067,
+      "peakMae": 0.282,
+      "nEvents": 3,
+      "nPoints": 679,
+      "hMinObs": 0.04,
+      "hMaxObs": 2.33,
+      "events": [
+        "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+        "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+        "25 Dicembre 2025/Santerno 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "14 Marzo 2025/Santerno_14_03_2025.xlsx",
+          "obsPeak": 2.33,
+          "predPeak": 2.16,
+          "peakErr": -0.17,
+          "dtPeakPredH": -0.25
+        },
+        {
+          "event": "19 Settembre 2024/Santerno_19_09_2024.xlsx",
+          "obsPeak": 2.21,
+          "predPeak": 1.63,
+          "peakErr": -0.58,
+          "dtPeakPredH": 4.5
+        },
+        {
+          "event": "25 Dicembre 2025/Santerno 25_12_25.xlsx",
+          "obsPeak": 1.11,
+          "predPeak": 1.21,
+          "peakErr": 0.1,
+          "dtPeakPredH": -21.5
+        }
+      ]
+    },
+    "53229": {
+      "targetId": "53229",
+      "targetName": "Ponte Felisio",
+      "mode": "single_muskingum_power",
+      "parents": [
+        {
+          "id": "3105",
+          "name": "Castelbolognese",
+          "lagHours": 0.75,
+          "kHours": 1,
+          "gamma": 0.65,
+          "hRef": -0.32,
+          "coef": 1.8641
+        }
+      ],
+      "lateralRain": null,
+      "intercept": 0.3772,
+      "tauEffectiveHours": 1.45,
+      "rmse": 0.135,
+      "loocvRmse": 0.145,
+      "r2": 0.9917,
+      "peakMae": 0.038,
+      "nEvents": 2,
+      "nPoints": 484,
+      "hMinObs": 0.4,
+      "hMaxObs": 6.27,
+      "events": [
+        "14 Marzo 2025/Senio_14_03_2025.xlsx",
+        "25 Dicembre 2025/Senio 25_12_25.xlsx"
+      ],
+      "diagnostics": [
+        {
+          "event": "14 Marzo 2025/Senio_14_03_2025.xlsx",
+          "obsPeak": 5.97,
+          "predPeak": 5.93,
+          "peakErr": -0.04,
+          "dtPeakPredH": 0
+        },
+        {
+          "event": "25 Dicembre 2025/Senio 25_12_25.xlsx",
+          "obsPeak": 6.27,
+          "predPeak": 6.23,
+          "peakErr": -0.04,
+          "dtPeakPredH": -0.25
+        }
+      ]
+    },
+    "53462": {
+      "targetId": "53462",
+      "targetName": "Ponte Albergone",
+      "mode": "interpolated_reach",
+      "interpolatedFrom": "3200->3194",
+      "parents": [
+        {
+          "id": "3200",
+          "name": "Pieve Cesato",
+          "lagHours": 1,
+          "kHours": 1,
+          "gamma": 0.9,
+          "hRef": 0.82,
+          "coef": 1.45
+        }
+      ],
+      "lateralRain": null,
+      "intercept": 0.15,
+      "tauEffectiveHours": 1.7,
+      "rmse": 0.45,
+      "loocvRmse": null,
+      "r2": 0.9828,
+      "peakMae": null,
+      "nEvents": 2,
+      "nPoints": 0,
+      "hMinObs": 0.9,
+      "hMaxObs": 9.5,
+      "events": [
+        "14 Marzo 2025/Lamone_14_03_2025.xlsx",
+        "25 Dicembre 2025/Lamone 25_12_25.xlsx"
+      ],
+      "diagnostics": []
+    }
+  },
+  "sigmaProfiles": {
+    "3037": {
+      "calm": 0.07,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.13,
+        0.26,
+        0.46,
+        0.6,
+        0.69,
+        0.69,
+        0.69,
+        0.69,
+        0.69,
+        0.69
+      ]
+    },
+    "3057": {
+      "calm": 0.1,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.27,
+        0.27,
+        0.34,
+        0.42,
+        0.57,
+        0.92,
+        1.15,
+        1.15,
+        1.15,
+        1.15
+      ]
+    },
+    "3102": {
+      "calm": 0.08,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.08,
+        0.08,
+        0.09,
+        0.28,
+        0.39,
+        0.39,
+        0.39,
+        0.39,
+        0.39,
+        0.39
+      ]
+    },
+    "3103": {
+      "calm": 0.06,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.11,
+        0.15,
+        0.19,
+        0.21,
+        0.28,
+        0.28,
+        0.31,
+        0.32,
+        0.33,
+        0.33
+      ]
+    },
+    "3105": {
+      "calm": 0.06,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.06,
+        0.09,
+        0.21,
+        0.37,
+        0.48,
+        0.83,
+        1.15,
+        1.15,
+        1.15,
+        1.15
+      ]
+    },
+    "3131": {
+      "calm": 0.12,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.12,
+        0.18,
+        0.28,
+        0.34,
+        0.41,
+        0.77,
+        1.15,
+        1.15,
+        1.15,
+        1.15
+      ]
+    },
+    "3132": {
+      "calm": 0.07,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.07,
+        0.07,
+        0.14,
+        0.18,
+        0.26,
+        0.41,
+        0.71,
+        1.15,
+        1.15,
+        1.15
+      ]
+    },
+    "3133": {
+      "calm": 0.06,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.06,
+        0.09,
+        0.23,
+        0.39,
+        0.55,
+        0.89,
+        1.15,
+        1.15,
+        1.15,
+        1.15
+      ]
+    },
+    "3134": {
+      "calm": 0.07,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.07,
+        0.07,
+        0.11,
+        0.19,
+        0.28,
+        0.48,
+        0.74,
+        1.05,
+        1.15,
+        1.15
+      ]
+    },
+    "3135": {
+      "calm": 0.05,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.05,
+        0.08,
+        0.17,
+        0.28,
+        0.35,
+        0.44,
+        0.61,
+        0.91,
+        1.15,
+        1.15
+      ]
+    },
+    "3136": {
+      "calm": 0.05,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.05,
+        0.1,
+        0.19,
+        0.26,
+        0.34,
+        0.53,
+        0.69,
+        0.8,
+        0.96,
+        1.15
+      ]
+    },
+    "3137": {
+      "calm": 0.05,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.05,
+        0.05,
+        0.11,
+        0.21,
+        0.3,
+        0.46,
+        0.63,
+        0.76,
+        0.83,
+        0.92
+      ]
+    },
+    "3140": {
+      "calm": 0.07,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.12,
+        0.26,
+        0.44,
+        0.62,
+        0.79,
+        1.15,
+        1.15,
+        1.15,
+        1.15,
+        1.15
+      ]
+    },
+    "3143": {
+      "calm": 0.05,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.07,
+        0.12,
+        0.18,
+        0.23,
+        0.29,
+        0.42,
+        0.58,
+        0.68,
+        0.74,
+        0.78
+      ]
+    },
+    "3156": {
+      "calm": 0.09,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.09,
+        0.18,
+        0.28,
+        0.35,
+        0.4,
+        0.89,
+        1.15,
+        1.15,
+        1.15,
+        1.15
+      ]
+    },
+    "3176": {
+      "calm": 0.09,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.18,
+        0.29,
+        0.48,
+        0.62,
+        0.76,
+        1.15,
+        1.15,
+        1.15,
+        1.15,
+        1.15
+      ]
+    },
+    "3189": {
+      "calm": 0.07,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.12,
+        0.19,
+        0.34,
+        0.5,
+        0.63,
+        0.92,
+        1.15,
+        1.15,
+        1.15,
+        1.15
+      ]
+    },
+    "3194": {
+      "calm": 0.04,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.07,
+        0.28,
+        0.38,
+        0.38,
+        0.52,
+        0.54,
+        0.66,
+        0.81,
+        1.01,
+        1.15
+      ]
+    },
+    "3195": {
+      "calm": 0.06,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.16,
+        0.27,
+        0.32,
+        0.33,
+        0.34,
+        0.34,
+        0.34,
+        0.4,
+        0.43,
+        0.46
+      ]
+    },
+    "3200": {
+      "calm": 0.04,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.04,
+        0.08,
+        0.22,
+        0.37,
+        0.53,
+        0.84,
+        1.14,
+        1.15,
+        1.15,
+        1.15
+      ]
+    },
+    "3204": {
+      "calm": 0.07,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.07,
+        0.1,
+        0.25,
+        0.42,
+        0.6,
+        0.89,
+        1.15,
+        1.15,
+        1.15,
+        1.15
+      ]
+    },
+    "3214": {
+      "calm": 0.07,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.67,
+        0.89,
+        0.9,
+        0.9,
+        0.99,
+        1.15,
+        1.15,
+        1.15,
+        1.15,
+        1.15
+      ]
+    },
+    "3217": {
+      "calm": 0.07,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.2,
+        0.28,
+        0.34,
+        0.47,
+        0.61,
+        0.61,
+        0.67,
+        0.67,
+        0.67,
+        0.67
+      ]
+    },
+    "5304": {
+      "calm": 0.1,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.31,
+        0.31,
+        0.31,
+        0.32,
+        0.38,
+        0.47,
+        0.59,
+        0.67,
+        0.72,
+        0.77
+      ]
+    },
+    "5439": {
+      "calm": 0.08,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.1,
+        0.16,
+        0.21,
+        0.33,
+        0.43,
+        0.52,
+        0.62,
+        0.7,
+        0.75,
+        0.77
+      ]
+    },
+    "5563": {
+      "calm": 0.06,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.09,
+        0.19,
+        0.26,
+        0.29,
+        0.32,
+        0.32,
+        0.39,
+        0.45,
+        0.48,
+        0.51
+      ]
+    },
+    "13040": {
+      "calm": 0.09,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.18,
+        0.27,
+        0.37,
+        0.41,
+        0.43,
+        0.49,
+        0.58,
+        0.65,
+        0.7,
+        0.72
+      ]
+    },
+    "53224": {
+      "calm": 0.06,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.08,
+        0.2,
+        0.56,
+        0.66,
+        0.73,
+        0.73,
+        0.73,
+        0.73,
+        0.73,
+        0.73
+      ]
+    },
+    "53229": {
+      "calm": 0.04,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.04,
+        0.05,
+        0.13,
+        0.2,
+        0.28,
+        0.47,
+        0.77,
+        1.15,
+        1.15,
+        1.15
+      ]
+    },
+    "53462": {
+      "calm": 0.1,
+      "leads": [
+        0.5,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "flood": [
+        0.24,
+        0.29,
+        0.36,
+        0.41,
+        0.45,
+        0.52,
+        0.53,
+        0.53,
+        0.53,
+        0.53
+      ]
+    }
+  }
+}

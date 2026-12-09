@@ -1,0 +1,849 @@
+{
+  "7": {
+    "nome": "S. Pietro Capofiume",
+    "bacino": "PIANURA RENO",
+    "sottobacino": "PIANURA RENO",
+    "comune": "MOLINELLA",
+    "quota": 1.5
+  },
+  "2281": {
+    "nome": "Imola Mario Neri",
+    "bacino": "SANTERNO",
+    "sottobacino": "SANTERNO",
+    "comune": "IMOLA",
+    "quota": 1.5
+  },
+  "2291": {
+    "nome": "Sasso Marconi Arpa",
+    "bacino": "RENO",
+    "sottobacino": "RENO",
+    "comune": "SASSO MARCONI",
+    "quota": 1.5
+  },
+  "2292": {
+    "nome": "S. Agata sul Santerno",
+    "bacino": "PIANURA RENO",
+    "sottobacino": "PIANURA RENO",
+    "comune": "SANT'AGATA SUL SANTERNO",
+    "quota": 1.5
+  },
+  "2295": {
+    "nome": "S. Pietro in Vincoli",
+    "bacino": "PIANURA RENO",
+    "sottobacino": "PIANURA RENO",
+    "comune": "RAVENNA",
+    "quota": 1.5
+  },
+  "2984": {
+    "nome": "Travallino",
+    "bacino": "PIANURA RENO",
+    "sottobacino": "PIANURA RENO",
+    "comune": "BARICELLA",
+    "quota": 1.5
+  },
+  "2985": {
+    "nome": "Alberino",
+    "bacino": "PIANURA RENO",
+    "sottobacino": "PIANURA RENO",
+    "comune": "MOLINELLA",
+    "quota": 1.5
+  },
+  "2986": {
+    "nome": "S. Giorgio Deserto",
+    "bacino": "PIANURA RENO",
+    "sottobacino": "PIANURA RENO",
+    "comune": "SAN GIORGIO DI PIANO",
+    "quota": 1.5
+  },
+  "2989": {
+    "nome": "Malalbergo",
+    "bacino": "PIANURA RENO",
+    "sottobacino": "PIANURA RENO",
+    "comune": "MALALBERGO",
+    "quota": 1.5
+  },
+  "2990": {
+    "nome": "Molinetto",
+    "bacino": "SILLARO",
+    "sottobacino": "SILLARO",
+    "comune": "IMOLA",
+    "quota": 1.5
+  },
+  "2993": {
+    "nome": "Dozza",
+    "bacino": "NAVILE - SAVENA ABBANDONATO",
+    "sottobacino": "NAVILE - SAVENA ABBANDONATO",
+    "comune": "BOLOGNA",
+    "quota": 1.5
+  },
+  "2994": {
+    "nome": "Monte Ceresa",
+    "bacino": "IDICE",
+    "sottobacino": "IDICE",
+    "comune": "PIANORO",
+    "quota": 1.5
+  },
+  "2995": {
+    "nome": "Loiano Renana",
+    "bacino": "IDICE",
+    "sottobacino": "IDICE",
+    "comune": "LOIANO",
+    "quota": 1.5
+  },
+  "3000": {
+    "nome": "Ca' Bortolani",
+    "bacino": "RENO",
+    "sottobacino": "RENO",
+    "comune": "VALSAMOGGIA",
+    "quota": 1.5
+  },
+  "3001": {
+    "nome": "Pracchia",
+    "bacino": "RENO",
+    "sottobacino": "RENO",
+    "comune": "",
+    "quota": 1.5
+  },
+  "3004": {
+    "nome": "Invaso",
+    "bacino": "RENO",
+    "sottobacino": "SETTA",
+    "comune": "SAN BENEDETTO VAL DI SAMBRO",
+    "quota": 1.5
+  },
+  "3007": {
+    "nome": "Casalecchio canonica",
+    "bacino": "RENO",
+    "sottobacino": "RENO",
+    "comune": "CASALECCHIO DI RENO",
+    "quota": 1.5
+  },
+  "3008": {
+    "nome": "Varignana lago rio rosso",
+    "bacino": "QUADERNA",
+    "sottobacino": "GAIANA",
+    "comune": "CASTEL SAN PIETRO TERME",
+    "quota": 1.5
+  },
+  "3029": {
+    "nome": "Monte Grosso",
+    "bacino": "MONTONE",
+    "sottobacino": "MONTONE",
+    "comune": "ROCCA SAN CASCIANO",
+    "quota": 1.5
+  },
+  "3030": {
+    "nome": "Rontana",
+    "bacino": "SENIO",
+    "sottobacino": "SINTRIA",
+    "comune": "BRISIGHELLA",
+    "quota": 1.5
+  },
+  "3031": {
+    "nome": "Corsicchie",
+    "bacino": "SAVIO",
+    "sottobacino": "SAVIO",
+    "comune": "BAGNO DI ROMAGNA",
+    "quota": 1.5
+  },
+  "3032": {
+    "nome": "Pratacci",
+    "bacino": "MONTONE",
+    "sottobacino": "MONTONE",
+    "comune": "PORTICO E SAN BENEDETTO",
+    "quota": 1.5
+  },
+  "3033": {
+    "nome": "Civitella",
+    "bacino": "RONCO",
+    "sottobacino": "RONCO",
+    "comune": "CIVITELLA DI ROMAGNA",
+    "quota": 1.5
+  },
+  "3035": {
+    "nome": "Ponte Braldo",
+    "bacino": "MONTONE",
+    "sottobacino": "MONTONE",
+    "comune": "FORLI'",
+    "quota": 1.5
+  },
+  "3036": {
+    "nome": "S. Maria Nova",
+    "bacino": "BEVANO",
+    "sottobacino": "BEVANO",
+    "comune": "BERTINORO",
+    "quota": 1.5
+  },
+  "3037": {
+    "nome": "Marradi",
+    "bacino": "LAMONE",
+    "sottobacino": "LAMONE",
+    "comune": "",
+    "quota": 1.5
+  },
+  "3040": {
+    "nome": "Monte Romano",
+    "bacino": "LAMONE",
+    "sottobacino": "LAMONE",
+    "comune": "BRISIGHELLA",
+    "quota": 1.5
+  },
+  "3042": {
+    "nome": "Voltre",
+    "bacino": "RONCO",
+    "sottobacino": "VOLTRE",
+    "comune": "CIVITELLA DI ROMAGNA",
+    "quota": 1.5
+  },
+  "3043": {
+    "nome": "Lastra",
+    "bacino": "RONCO",
+    "sottobacino": "RONCO",
+    "comune": "BAGNO DI ROMAGNA",
+    "quota": 1.5
+  },
+  "3044": {
+    "nome": "Trebbio",
+    "bacino": "LAMONE",
+    "sottobacino": "MARZENO",
+    "comune": "MODIGLIANA",
+    "quota": 1.5
+  },
+  "3045": {
+    "nome": "Monte Iottone",
+    "bacino": "SAVIO",
+    "sottobacino": "SAVIO",
+    "comune": "MERCATO SARACENO",
+    "quota": 1.5
+  },
+  "3047": {
+    "nome": "Maiano",
+    "bacino": "SAVIO",
+    "sottobacino": "SAVIO",
+    "comune": "SANT'AGATA FELTRIA",
+    "quota": 1.5
+  },
+  "3048": {
+    "nome": "Roversano",
+    "bacino": "SAVIO",
+    "sottobacino": "SAVIO",
+    "comune": "CESENA",
+    "quota": 1.5
+  },
+  "3049": {
+    "nome": "Bibbiana",
+    "bacino": "SENIO",
+    "sottobacino": "SENIO",
+    "comune": "",
+    "quota": 1.5
+  },
+  "3050": {
+    "nome": "Corniolo",
+    "bacino": "RONCO",
+    "sottobacino": "RONCO",
+    "comune": "SANTA SOFIA",
+    "quota": 1.5
+  },
+  "3051": {
+    "nome": "Ponte Vico",
+    "bacino": "MONTONE",
+    "sottobacino": "MONTONE",
+    "comune": "RUSSI",
+    "quota": 1.5
+  },
+  "3053": {
+    "nome": "Matellica",
+    "bacino": "SAVIO",
+    "sottobacino": "SAVIO",
+    "comune": "RAVENNA",
+    "quota": 1.5
+  },
+  "3054": {
+    "nome": "Casaglia",
+    "bacino": "LAMONE",
+    "sottobacino": "LAMONE",
+    "comune": "",
+    "quota": 1.5
+  },
+  "3055": {
+    "nome": "Castrocaro",
+    "bacino": "MONTONE",
+    "sottobacino": "MONTONE",
+    "comune": "CASTROCARO TERME E TERRA DEL SOLE",
+    "quota": 1.5
+  },
+  "3056": {
+    "nome": "Montriolo",
+    "bacino": "RONCO",
+    "sottobacino": "RONCO",
+    "comune": "SANTA SOFIA",
+    "quota": 1.5
+  },
+  "3057": {
+    "nome": "Tebano",
+    "bacino": "SENIO",
+    "sottobacino": "SENIO",
+    "comune": "CASTEL BOLOGNESE",
+    "quota": 1.5
+  },
+  "3058": {
+    "nome": "Caminate",
+    "bacino": "RONCO",
+    "sottobacino": "RONCO",
+    "comune": "MELDOLA",
+    "quota": 1.5
+  },
+  "3060": {
+    "nome": "Madonna dei Fornelli",
+    "bacino": "RENO",
+    "sottobacino": "SETTA",
+    "comune": "SAN BENEDETTO VAL DI SAMBRO",
+    "quota": 1.5
+  },
+  "3062": {
+    "nome": "Monteacuto delle Alpi",
+    "bacino": "RENO",
+    "sottobacino": "SILLA",
+    "comune": "LIZZANO IN BELVEDERE",
+    "quota": 1.5
+  },
+  "3096": {
+    "nome": "Bazzano",
+    "bacino": "SAMOGGIA",
+    "sottobacino": "SAMOGGIA",
+    "comune": "VALSAMOGGIA",
+    "quota": 1.5
+  },
+  "3097": {
+    "nome": "Pianoro",
+    "bacino": "IDICE",
+    "sottobacino": "SAVENA",
+    "comune": "PIANORO",
+    "quota": 1.5
+  },
+  "3104": {
+    "nome": "Vergato",
+    "bacino": "RENO",
+    "sottobacino": "RENO",
+    "comune": "VERGATO",
+    "quota": 1.5
+  },
+  "3106": {
+    "nome": "Casalecchio canale",
+    "bacino": "RENO",
+    "sottobacino": "CANALE DI RENO",
+    "comune": "CASALECCHIO DI RENO",
+    "quota": 1.5
+  },
+  "3118": {
+    "nome": "Secondo Salto",
+    "bacino": "RENO",
+    "sottobacino": "CAVO NAPOLEONICO",
+    "comune": "TERRE DEL RENO",
+    "quota": 1.5
+  },
+  "3124": {
+    "nome": "Lavino di Sopra",
+    "bacino": "SAMOGGIA",
+    "sottobacino": "LAVINO",
+    "comune": "ZOLA PREDOSA",
+    "quota": 1.5
+  },
+  "3137": {
+    "nome": "Alfonsine",
+    "bacino": "SENIO",
+    "sottobacino": "SENIO",
+    "comune": "ALFONSINE",
+    "quota": 1.5
+  },
+  "3142": {
+    "nome": "Porretta Terme",
+    "bacino": "RENO",
+    "sottobacino": "RENO",
+    "comune": "ALTO RENO TERME",
+    "quota": 1.5
+  },
+  "3143": {
+    "nome": "Imola",
+    "bacino": "SANTERNO",
+    "sottobacino": "SANTERNO",
+    "comune": "IMOLA",
+    "quota": 1.5
+  },
+  "3148": {
+    "nome": "Saletto",
+    "bacino": "NAVILE - SAVENA ABBANDONATO",
+    "sottobacino": "NAVILE - SAVENA ABBANDONATO",
+    "comune": "BENTIVOGLIO",
+    "quota": 1.5
+  },
+  "3156": {
+    "nome": "Correcchio Sillaro",
+    "bacino": "SILLARO",
+    "sottobacino": "CORRECCHIO",
+    "comune": "IMOLA",
+    "quota": 1.5
+  },
+  "3189": {
+    "nome": "Faenza",
+    "bacino": "LAMONE",
+    "sottobacino": "LAMONE",
+    "comune": "FAENZA",
+    "quota": 1.5
+  },
+  "5303": {
+    "nome": "Centonara",
+    "bacino": "QUADERNA",
+    "sottobacino": "QUADERNA",
+    "comune": "OZZANO DELL'EMILIA",
+    "quota": 1.5
+  },
+  "5314": {
+    "nome": "Sostegno Reno",
+    "bacino": "RENO",
+    "sottobacino": "RENO",
+    "comune": "SALA BOLOGNESE",
+    "quota": 1.5
+  },
+  "5316": {
+    "nome": "Anzola",
+    "bacino": "SAMOGGIA",
+    "sottobacino": "GHIRONDA",
+    "comune": "ANZOLA DELL'EMILIA",
+    "quota": 1.5
+  },
+  "5343": {
+    "nome": "Monteombraro",
+    "bacino": "SAMOGGIA",
+    "sottobacino": "SAMOGGIA",
+    "comune": "ZOCCA",
+    "quota": 1.5
+  },
+  "5345": {
+    "nome": "Cottede",
+    "bacino": "RENO",
+    "sottobacino": "SETTA",
+    "comune": "CASTIGLIONE DEI PEPOLI",
+    "quota": 1.5
+  },
+  "5346": {
+    "nome": "Firenzuola",
+    "bacino": "SANTERNO",
+    "sottobacino": "SANTERNO",
+    "comune": "",
+    "quota": 1.5
+  },
+  "5347": {
+    "nome": "Piancaldoli",
+    "bacino": "SILLARO",
+    "sottobacino": "SILLARO",
+    "comune": "",
+    "quota": 1.5
+  },
+  "5348": {
+    "nome": "Palazzuolo sul Senio",
+    "bacino": "SENIO",
+    "sottobacino": "SENIO",
+    "comune": "",
+    "quota": 1.5
+  },
+  "5356": {
+    "nome": "Casoni di Romagna",
+    "bacino": "IDICE",
+    "sottobacino": "IDICE",
+    "comune": "MONTERENZIO",
+    "quota": 1.5
+  },
+  "5384": {
+    "nome": "S. Martino in Casola",
+    "bacino": "SAMOGGIA",
+    "sottobacino": "SAMOGGIA",
+    "comune": "MONTE SAN PIETRO",
+    "quota": 1.5
+  },
+  "5439": {
+    "nome": "Borgo Tossignano",
+    "bacino": "SANTERNO",
+    "sottobacino": "SANTERNO",
+    "comune": "BORGO TOSSIGNANO",
+    "quota": 1.5
+  },
+  "5440": {
+    "nome": "Le Taverne",
+    "bacino": "SANTERNO",
+    "sottobacino": "SANTERNO",
+    "comune": "FONTANELICE",
+    "quota": 1.5
+  },
+  "5450": {
+    "nome": "Riola di Labante",
+    "bacino": "RENO",
+    "sottobacino": "RENO",
+    "comune": "CASTEL D'AIANO",
+    "quota": 1.5
+  },
+  "5451": {
+    "nome": "S. Clemente",
+    "bacino": "SILLARO",
+    "sottobacino": "SILLARO",
+    "comune": "CASTEL SAN PIETRO TERME",
+    "quota": 1.5
+  },
+  "5452": {
+    "nome": "Barco",
+    "bacino": "SANTERNO",
+    "sottobacino": "SANTERNO",
+    "comune": "",
+    "quota": 1.5
+  },
+  "5454": {
+    "nome": "Monte Faggiola",
+    "bacino": "SENIO",
+    "sottobacino": "SENIO",
+    "comune": "",
+    "quota": 1.5
+  },
+  "5455": {
+    "nome": "Monte Albano",
+    "bacino": "SENIO",
+    "sottobacino": "SENIO",
+    "comune": "CASOLA VALSENIO",
+    "quota": 1.5
+  },
+  "5458": {
+    "nome": "Monghidoro",
+    "bacino": "IDICE",
+    "sottobacino": "SAVENA",
+    "comune": "MONGHIDORO",
+    "quota": 1.5
+  },
+  "5459": {
+    "nome": "Treppio",
+    "bacino": "RENO",
+    "sottobacino": "RENO",
+    "comune": "",
+    "quota": 1.5
+  },
+  "5524": {
+    "nome": "S. Ruffillo Savena",
+    "bacino": "IDICE",
+    "sottobacino": "SAVENA",
+    "comune": "BOLOGNA",
+    "quota": 1.5
+  },
+  "5562": {
+    "nome": "Monte San Pietro",
+    "bacino": "SAMOGGIA",
+    "sottobacino": "LAVINO",
+    "comune": "MONTE SAN PIETRO",
+    "quota": 1.5
+  },
+  "5563": {
+    "nome": "Casola Valsenio",
+    "bacino": "SENIO",
+    "sottobacino": "SENIO",
+    "comune": "CASOLA VALSENIO",
+    "quota": 1.5
+  },
+  "6227": {
+    "nome": "Mezzolara",
+    "bacino": "PIANURA RENO",
+    "sottobacino": "PIANURA RENO",
+    "comune": "BUDRIO",
+    "quota": 1.5
+  },
+  "6232": {
+    "nome": "Castel San Pietro Arpa",
+    "bacino": "PIANURA RENO",
+    "sottobacino": "PIANURA RENO",
+    "comune": "CASTEL SAN PIETRO TERME",
+    "quota": 1.5
+  },
+  "6257": {
+    "nome": "Granarolo Faentino",
+    "bacino": "PIANURA RENO",
+    "sottobacino": "PIANURA RENO",
+    "comune": "FAENZA",
+    "quota": 1.5
+  },
+  "6259": {
+    "nome": "Cusercoli",
+    "bacino": "RONCO",
+    "sottobacino": "RONCO",
+    "comune": "CIVITELLA DI ROMAGNA",
+    "quota": 1.5
+  },
+  "6264": {
+    "nome": "Padulle Sala Bolognese",
+    "bacino": "PIANURA RENO",
+    "sottobacino": "PIANURA RENO",
+    "comune": "SALA BOLOGNESE",
+    "quota": 1.5
+  },
+  "6289": {
+    "nome": "Modigliana Arpa",
+    "bacino": "MONTONE",
+    "sottobacino": "MONTONE",
+    "comune": "MODIGLIANA",
+    "quota": 1.5
+  },
+  "7218": {
+    "nome": "Zola Predosa",
+    "bacino": "SAMOGGIA",
+    "sottobacino": "GHIRONDA",
+    "comune": "ZOLA PREDOSA",
+    "quota": 1.5
+  },
+  "11110": {
+    "nome": "Prugnolo",
+    "bacino": "QUADERNA",
+    "sottobacino": "QUADERNA",
+    "comune": "CASTEL SAN PIETRO TERME",
+    "quota": 1.5
+  },
+  "12411": {
+    "nome": "Bologna San Luca",
+    "bacino": "RENO",
+    "sottobacino": "RENO",
+    "comune": "BOLOGNA",
+    "quota": 1.5
+  },
+  "12465": {
+    "nome": "Lama",
+    "bacino": "RONCO",
+    "sottobacino": "RONCO",
+    "comune": "BAGNO DI ROMAGNA",
+    "quota": 1.5
+  },
+  "12466": {
+    "nome": "Campigna",
+    "bacino": "RONCO",
+    "sottobacino": "RONCO",
+    "comune": "SANTA SOFIA",
+    "quota": 1.5
+  },
+  "12467": {
+    "nome": "Diga di Ridracoli",
+    "bacino": "RONCO",
+    "sottobacino": "RONCO",
+    "comune": "BAGNO DI ROMAGNA",
+    "quota": 1.5
+  },
+  "12468": {
+    "nome": "Capaccio",
+    "bacino": "RONCO",
+    "sottobacino": "RONCO",
+    "comune": "BAGNO DI ROMAGNA",
+    "quota": 1.5
+  },
+  "12633": {
+    "nome": "Castel del Rio",
+    "bacino": "SANTERNO",
+    "sottobacino": "SANTERNO",
+    "comune": "CASTEL DEL RIO",
+    "quota": 1.5
+  },
+  "12719": {
+    "nome": "Canocchia Botte monte",
+    "bacino": "PIANURA RENO",
+    "sottobacino": "PIANURA RENO",
+    "comune": "BOLOGNA",
+    "quota": 1.5
+  },
+  "12720": {
+    "nome": "Fondo Martignone",
+    "bacino": "SAMOGGIA",
+    "sottobacino": "SAMOGGIA",
+    "comune": "VALSAMOGGIA",
+    "quota": 1.5
+  },
+  "12721": {
+    "nome": "Cassa Dosolo",
+    "bacino": "PIANURA RENO",
+    "sottobacino": "PIANURA RENO",
+    "comune": "SALA BOLOGNESE",
+    "quota": 1.5
+  },
+  "12994": {
+    "nome": "Paderno",
+    "bacino": "RENO",
+    "sottobacino": "RAVONE",
+    "comune": "BOLOGNA",
+    "quota": 1.5
+  },
+  "12997": {
+    "nome": "S. Cassiano sul Lamone",
+    "bacino": "LAMONE",
+    "sottobacino": "LAMONE",
+    "comune": "BRISIGHELLA",
+    "quota": 1.5
+  },
+  "14101": {
+    "nome": "Bologna idrografico",
+    "bacino": "NAVILE - SAVENA ABBANDONATO",
+    "sottobacino": "NAVILE - SAVENA ABBANDONATO",
+    "comune": "BOLOGNA",
+    "quota": 1.5
+  },
+  "53097": {
+    "nome": "S. Zeno",
+    "bacino": "MONTONE",
+    "sottobacino": "RABBI",
+    "comune": "GALEATA",
+    "quota": 1.5
+  },
+  "53133": {
+    "nome": "Tredozio",
+    "bacino": "LAMONE",
+    "sottobacino": "MARZENO",
+    "comune": "TREDOZIO",
+    "quota": 1.5
+  },
+  "53134": {
+    "nome": "Premilcuore",
+    "bacino": "MONTONE",
+    "sottobacino": "RABBI",
+    "comune": "PREMILCUORE",
+    "quota": 1.5
+  },
+  "53138": {
+    "nome": "Verghereto",
+    "bacino": "SAVIO",
+    "sottobacino": "SAVIO",
+    "comune": "VERGHERETO",
+    "quota": 1.5
+  },
+  "53148": {
+    "nome": "Villa Ghigi",
+    "bacino": "RENO",
+    "sottobacino": "APOSA",
+    "comune": "BOLOGNA",
+    "quota": 1.5
+  },
+  "53255": {
+    "nome": "Farneto",
+    "bacino": "IDICE",
+    "sottobacino": "ZENA",
+    "comune": "SAN LAZZARO DI SAVENA",
+    "quota": 1.5
+  },
+  "53433": {
+    "nome": "Monzuno",
+    "bacino": "RENO",
+    "sottobacino": "SAVENA",
+    "comune": "MONZUNO",
+    "quota": 1.5
+  },
+  "53434": {
+    "nome": "Riola di Vergato",
+    "bacino": "RENO",
+    "sottobacino": "RENO MONTANO",
+    "comune": "GRIZZANA MORANDI",
+    "quota": 1.5
+  },
+  "53439": {
+    "nome": "Settefonti",
+    "bacino": "QUADERNA",
+    "sottobacino": "QUADERNA",
+    "comune": "OZZANO DELL'EMILIA",
+    "quota": 1.5
+  },
+  "53440": {
+    "nome": "Serpieri",
+    "bacino": "RENO",
+    "sottobacino": "NAVILE - SAVENA ABBANDONATO",
+    "comune": "BOLOGNA",
+    "quota": 1.5
+  },
+  "53441": {
+    "nome": "Marina di Ravenna",
+    "bacino": "PIANURA FRA LAMONE E FIUMI UNITI",
+    "sottobacino": "PIANURA FRA LAMONE E FIUMI UNITI",
+    "comune": "RAVENNA",
+    "quota": 1.5
+  },
+  "53442": {
+    "nome": "Rocca San Casciano Meteo",
+    "bacino": "FIUMI UNITI",
+    "sottobacino": "MONTONE",
+    "comune": "ROCCA SAN CASCIANO",
+    "quota": 1.5
+  },
+  "53443": {
+    "nome": "Diga di Pavana",
+    "bacino": "RENO",
+    "sottobacino": "RENO MONTANO",
+    "comune": "CASTEL DI CASIO",
+    "quota": 1.5
+  },
+  "53444": {
+    "nome": "Diga di Brasimone",
+    "bacino": "RENO",
+    "sottobacino": "RENO MONTANO",
+    "comune": "CAMUGNANO",
+    "quota": 1.5
+  },
+  "53445": {
+    "nome": "Idrovora Fosso Ghiaia",
+    "bacino": "PIANURA FRA FIUMI UNITI E BEVANO",
+    "sottobacino": "PIANURA FRA FIUMI UNITI E BEVANO",
+    "comune": "RAVENNA",
+    "quota": 1.5
+  },
+  "53446": {
+    "nome": "DIga di Quarto",
+    "bacino": "SAVIO",
+    "sottobacino": "SAVIO",
+    "comune": "SARSINA",
+    "quota": 1.5
+  },
+  "53447": {
+    "nome": "Corniolo",
+    "bacino": "FIUMI UNITI",
+    "sottobacino": "RONCO",
+    "comune": "SANTA SOFIA",
+    "quota": 1.5
+  },
+  "53448": {
+    "nome": "Diga di Suviana",
+    "bacino": "RENO",
+    "sottobacino": "RENO MONTANO",
+    "comune": "CAMUGNANO",
+    "quota": 1.5
+  },
+  "53452": {
+    "nome": "Ravenna urbana",
+    "bacino": "PIANURA FRA LAMONE E MONTONE",
+    "sottobacino": "PIANURA FRA LAMONE E MONTONE",
+    "comune": "RAVENNA",
+    "quota": 1.5
+  },
+  "53453": {
+    "nome": "Forlì Urbana",
+    "bacino": "RONCO",
+    "sottobacino": "RONCO",
+    "comune": "FORLI'",
+    "quota": 1.5
+  },
+  "53455": {
+    "nome": "Loiano Meteo",
+    "bacino": "IDICE",
+    "sottobacino": "SAVENA",
+    "comune": "LOIANO",
+    "quota": 1.5
+  },
+  "53456": {
+    "nome": "Rullato",
+    "bacino": "SAVIO",
+    "sottobacino": "BORELLO",
+    "comune": "CIVITELLA DI ROMAGNA",
+    "quota": 1.5
+  },
+  "53457": {
+    "nome": "Molino di Zena",
+    "bacino": "IDICE",
+    "sottobacino": "ZENA",
+    "comune": "PIANORO",
+    "quota": 1.5
+  }
+}
